@@ -1,49 +1,47 @@
-FROSTLINE - DEVPOST SUBMISSION TEXT
-===================================
-Replace every [BRACKET]. Delete this header. Paste the rest into the "Project story / About" field.
+FROSTLINE — DEVPOST PROJECT STORY DRAFT
+======================================
+Working draft, not a submission. The team must fill the clearly marked contributor and reflection fields, check every statement against the final build, and review the event's submission requirements before publishing.
 
-PROJECT NAME:  FROSTLINE
-TAGLINE:       Winter emergency co-pilot that works even offline
+PROJECT NAME: FROSTLINE
+TAGLINE: Winter safety guidance, scenarios and response tools
 
 ## Inspiration
-Winter emergencies are dangerous because they combine cold, ice, darkness and isolation: cars stuck in blizzards, homes without power, people living alone. Most apps only show a forecast, and none of them keep working when the network fails. We wanted one simple tool that helps people prepare, make the right decisions under stress, and get help.
+Winter weather can create hazards involving cold, ice, darkness and isolation. FROSTLINE brings together a weather-based educational hazard indicator, interactive safety scenarios and tools for preparing a status message or finding mapped help. It is designed to make selected guidance easier to explore; it is not a replacement for official alerts or emergency services.
 
 ## What it does
 FROSTLINE has three modes:
-- RADAR: live weather becomes a 0-100 danger score, wind chill, a frostbite clock (how fast bare skin can freeze), a 48-hour risk timeline and a kit checklist that adapts to the forecast. "Storm Lab" lets anyone simulate a storm with sliders, and the snowfall in the background reacts to the real danger level.
-- SURVIVE: an interactive survival simulator. You face a stranded car in a blizzard, a blackout at -20 C and a hypothermia emergency on a mountain. Every wrong choice lowers a warmth meter; every answer is explained, and you earn stars and a rank.
-- RESPOND: an SOS beacon (Morse-code light, sound and vibration), one-tap status messages with GPS and conditions, a map of nearby hospitals, fire stations and shelters, a Neighbor Watch checklist for vulnerable neighbors, and a Responder Brief: a ready-made situation report for first responders.
-It is a web app you can install on your phone, and Survive plus the last forecast keep working with no internet.
+- RADAR displays weather data from Open-Meteo, a project-defined 0–100 hazard indicator, wind chill, frostbite-risk bands, a 48-hour outlook, a forecast-based kit checklist and a separate Storm Lab simulation. The indicator is an educational heuristic, not an official warning or validated prediction.
+- SURVIVE contains four interactive scenarios: a stranded car in a blizzard, a home blackout, suspected hypothermia on a mountain and possible frostbite on a ski lift. Answers include explanations and source references. Progress is saved in the browser.
+- RESPOND provides an SOS screen/audio/vibration beacon, a phone-dialer link, an optional status message that can include GPS coordinates, a nearby-place map, a locally stored Neighbor Watch checklist and a responder brief. Nearby-place lookup and map tiles require internet. SOS is not a guaranteed way to alert rescuers.
+
+The site has a web app manifest and service worker. Some browsers may offer installation; availability varies by platform. The cached app shell and survival content can work offline after a successful load. Live weather, search, maps and nearby-place queries require an internet connection. Test offline behaviour on the device used for the demo before claiming that it was demonstrated.
 
 ## How we built it
-Plain HTML, CSS and JavaScript (no framework, no build step), hosted on GitHub Pages.
-- Weather and city search: Open-Meteo API.
-- Maps and places: OpenStreetMap, the Overpass API and Leaflet.
-- Browser features: Geolocation, Web Audio, Vibration, Web Share, Wake Lock and a Service Worker for offline use.
-- Danger score: wind chill index (Environment Canada / US NWS formula), official frostbite risk bands, plus snowfall, gusts, freezing rain and visibility.
-The code is split into independent modules, so four teammates could work in parallel without conflicts.
+The app uses plain HTML, CSS and JavaScript with no build step and is published through GitHub Pages. Open-Meteo supplies weather and geocoding; OpenStreetMap data, the Overpass API and Leaflet support nearby-place search and maps. Browser features include geolocation, Web Audio, vibration, Web Share and Wake Lock where supported. The service worker caches same-origin app files; it does not cache location-bearing API requests.
+
+The RADAR indicator combines selected weather inputs using project-defined weights and thresholds. It is a prototype heuristic, not a validated public-warning system. Source notes for the SURVIVE guidance are in `docs/SOURCES_C_EN.md`.
 
 ## What we made ourselves and what AI did
-[WRITE THE TRUTH. Example to adapt:]
-We used Claude (an AI assistant from Anthropic) to generate the first version of the code from our design brief and module specification.
-Our team: [A: ...]. [B: ...]. [C: ...]. [D: ...].
-For example: we designed the concept and the three modes, researched and fact-checked the survival content against Red Cross, CDC and Ready.gov guidance, customized thresholds, texts and scenarios, tested everything on real phones, and wrote the script and recorded the demo video.
+**Complete this accurately as a team before submission.** Do not copy unverified examples.
+
+- Team members and specific contributions: [A: name and verified contribution] [B: name and verified contribution] [C: name and verified contribution] [D: name and verified contribution]
+- AI tools used and what they helped produce: [team to confirm from actual work]
+- Human review, testing and recording actually completed: [team to confirm]
 
 ## Challenges we ran into
-[FILL IN with 2-3 real problems, e.g. making the app work offline, getting GPS permissions on phones, making the page readable on small screens, coordinating four people in one repository.]
+[Team: add two or three real challenges and how the team handled them. Do not claim testing or validation that did not happen.]
 
 ## Accomplishments that we're proud of
-- One app that covers prepare, survive and respond for people, communities and first responders.
-- It works on a phone with no install and keeps working offline.
-- [ADD something real you are proud of.]
+The repository brings a weather dashboard, four safety-learning scenarios and response-oriented tools together in a no-build-step web app. The survival guidance includes source notes, and app data handling and offline boundaries are documented. Add other accomplishments only if the team can verify them.
 
 ## What we learned
-[EACH TEAMMATE: 1 sentence.]
+[Each teammate: add one sentence in their own words.]
 
 ## What's next
-Official weather alert feeds, more languages, more scenarios, and a community check-in network with a backend so neighbors can see who has been contacted.
+Possible next steps include official weather-alert integrations, more languages, further scenario review, and a privacy-conscious way for a community to coordinate check-ins. These are future ideas, not current features.
 
-## Safety note
-FROSTLINE is an educational project. In a real emergency, call your local emergency number first.
+## Safety and privacy
+FROSTLINE is an educational project, not an emergency service. Its hazard indicator is not an official alert, and mapped facilities may be incomplete or outdated. In an emergency, contact the local emergency number first. Location is requested only when the user asks for location-dependent features; coordinates may be included in a message the user chooses to share. The app stores some preferences, forecast data and checklist entries in browser storage on the device.
 
-BUILT WITH (tags):  html5, css3, javascript, open-meteo, openstreetmap, leaflet, overpass-api, service-worker, github-pages, claude
+## Built with
+HTML5, CSS, JavaScript, Open-Meteo, OpenStreetMap, Overpass API, Leaflet, Service Worker, GitHub Pages.
