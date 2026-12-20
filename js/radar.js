@@ -3,9 +3,10 @@
   const F = window.Frost, R = window.FrostRisk;
   if (!F || !R) return;
 
-  // ---- Places you can pick. B: add your own town here! ----
+  // ---- Places you can pick. B: hometown preset added right under Fairbanks. ----
   const PRESETS = [
     { name: 'Fairbanks, Alaska (USA)', lat: 64.8378, lon: -147.7164 },
+    { name: 'Milano (Italy)', lat: 45.4642, lon: 9.1900 }, // B: hometown preset
     { name: 'Chicago (USA)', lat: 41.8781, lon: -87.6298 },
     { name: 'Oymyakon (Russia)', lat: 63.4608, lon: 142.7858 },
     { name: 'Rome (Italy)', lat: 41.9028, lon: 12.4964 }
