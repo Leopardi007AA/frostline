@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FROSTLINE - Winter Emergency Co-Pilot</title>
+<meta name="description" content="FROSTLINE predicts winter danger, trains you to survive it and helps you respond. It even works offline.">
+<meta name="theme-color" content="#06121f">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/radar.css">
+<link rel="stylesheet" href="css/survive.css">
+<link rel="stylesheet" href="css/respond.css">
+</head>
+<body>
+<canvas id="snow" aria-hidden="true"></canvas>
+
+<header class="top">
+  <div class="brand">
+    <svg class="logo" viewBox="0 0 24 24" aria-hidden="true"><g stroke="currentColor" stroke-width="1.8" stroke-linecap="round" fill="none"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7"/><path d="M9.5 3.8L12 6l2.5-2.2M9.5 20.2L12 18l2.5 2.2"/></g></svg>
+    <div>
+      <h1>FROSTLINE</h1>
+      <p>Winter emergency co-pilot &middot; works when the signal doesn't</p>
+    </div>
+  </div>
+  <div id="netBadge" class="badge online">online</div>
+</header>
+
+<main>
+  <section id="tab-radar" class="tab active" aria-label="Radar"></section>
+  <section id="tab-survive" class="tab" aria-label="Survive"></section>
+  <section id="tab-respond" class="tab" aria-label="Respond"></section>
+  <p class="disclaimer">FROSTLINE is an educational project. In a real emergency call your local emergency number first. Data: Open-Meteo, OpenStreetMap.</p>
+</main>
+
+<nav class="bottom" aria-label="Main">
+  <button data-tab="radar" class="active"><span>&#10052;</span>Radar</button>
+  <button data-tab="survive"><span>&#9889;</span>Survive</button>
+  <button data-tab="respond"><span>&#128737;</span>Respond</button>
+</nav>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="js/app.js"></script>
+<script src="js/snow.js"></script>
+<script src="js/risk.js"></script>
+<script src="js/radar.js"></script>
+<script src="js/scenarios.js"></script>
+<script src="js/survive.js"></script>
+<script src="js/respond.js"></script>
+<script src="js/boot.js"></script>
+</body>
+</html>

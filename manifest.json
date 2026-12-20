@@ -1,0 +1,11 @@
+{
+  "name": "FROSTLINE - Winter Emergency Co-Pilot",
+  "short_name": "FROSTLINE",
+  "description": "Predict, survive and respond to winter emergencies. Works offline.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#06121f",
+  "theme_color": "#06121f",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
