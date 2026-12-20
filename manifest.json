@@ -1,7 +1,7 @@
 {
   "name": "FROSTLINE - Winter Emergency Co-Pilot",
   "short_name": "FROSTLINE",
-  "description": "Predict, survive and respond to winter emergencies. Works offline.",
+  "description": "Educational winter-safety guidance with survival scenarios and response tools. Some features require internet access.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
