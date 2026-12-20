@@ -1,0 +1,24 @@
+FROSTLINE - DEVPOST TEXT FROM ROLE C (Survive + Storyteller)
+================================================================
+A: copy the parts you need into DEVPOST_TEXT_EN.txt.
+
+1) "What it does" -> replace the SURVIVE bullet with:
+
+- SURVIVE: an interactive survival simulator with four missions: a car stranded in a blizzard, a blackout at -20 C, hypothermia on a mountain and frostbite on a ski lift. Three decisions per mission, each mistake costs 34% of your body heat, and three mistakes and the cold wins. Every answer is explained with advice from the CDC, Ready.gov and the American Red Cross. You earn up to three stars per mission and a rank, from Rookie to Guardian.
+
+2) "What we made ourselves and what AI did" -> sentence for [C: ...]:
+
+[C: I designed the four Survive missions, wrote and edited the stories, questions and explanations, and checked every safety tip against official CDC, Ready.gov and American Red Cross pages (docs/SOURCES_C_EN.md). I also wrote the video script and recorded scenes 1 and 3.]
+
+3) "Challenges we ran into" -> one possible item from C:
+
+- Making the game readable on small phones (down to 320 px) and fitting it between the app header and the bottom bar, with no scrolling of the page itself.
+
+4) "What we learned" -> one sentence from C:
+
+- The safest move is often the one that feels wrong: in a blizzard you stay in your stuck car and run the engine only about 10 minutes each hour, and you never rub a frostbitten area.
+
+5) AI honesty (rule from the guide)
+
+- The video script and the Survive texts were drafted with the help of an AI assistant (Claude) and then edited and checked by role C against official sources.
+- The demo clip FROSTLINE_C_demo_scena1_scena3_voce-AI-provv.mp4 uses an AI placeholder voice. It is only a draft for timing and editing; the final video uses our own voices.

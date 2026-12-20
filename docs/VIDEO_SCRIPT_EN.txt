@@ -5,9 +5,12 @@ Speak slowly and clearly. It is fine to make small mistakes: record each scene 2
 
 SCENE 1 - HOOK  (0:00 - 0:28)   Speaker: C
 Screen: Radar tab, Fairbanks, snow falling. Slowly zoom on the danger score.
-"Every winter, storms trap people in their cars, cut power to their homes, and push first responders to the limit.
-People do not realize how dangerous the cold is until it is too late. And when the signal drops, the apps they need disappear.
-We are [TEAM NAME], and this is FROSTLINE: a winter emergency co-pilot that helps you predict, survive and respond. Even offline."
+"January. Minus fifteen degrees. The road home is gone under the snow.
+Somewhere in the storm, a car is stuck, and the battery is dying.
+Every winter, storms like this catch people, families and rescue teams by surprise.
+What if your phone could see the danger before you do, and teach you what to do when it hits?
+This is FROSTLINE: predict, survive and respond. Even offline."
+[Pause 1 second. Cut to scene 2.]
 
 SCENE 2 - RADAR  (0:28 - 1:25)   Speaker: B
 Screen: Radar tab. Scroll slowly: score -> stat cards -> 48-hour chart -> kit list -> open Storm Lab and drag sliders to EXTREME.
@@ -20,13 +23,15 @@ the frostbite clock drops under two minutes, and the snow in the background gets
 Weather is not just a forecast. It is a decision."
 
 SCENE 3 - SURVIVE  (1:25 - 2:28)   Speaker: C
-Screen: Survive tab -> "Stranded in a blizzard" -> choose a WRONG answer on purpose (walking away) -> show warmth bar drop + explanation -> then correct answers -> end screen with stars and rank.
-"Knowing is not enough. You have to act under stress. Survive is a simulator.
-Your car is stuck in a blizzard. Every choice matters, and a wrong one makes you colder.
-I will pick a wrong answer on purpose: walking away from the car. See the warmth meter drop, and read why experts say to stay with your vehicle.
-Now the right choices: stay in the car, call once and save battery, run the engine ten minutes an hour with the exhaust pipe clear.
-At the end we get stars, a rank, and the lessons. [ONLY SAY THE NEXT SENTENCE IF YOU REALLY CHECKED: We checked every lesson against Red Cross, CDC and Ready.gov guidance.]
-There are [3 or 4] missions: blizzard, blackout, mountain hypothermia[, and frostbite]."
+Screen: Survive tab (rank Rookie) -> "Stranded in a Blizzard" -> Start -> choose a WRONG answer on purpose (walking away) -> show the body heat bar drop to 66% + explanation -> 3 wrong answers: "The cold won this time." -> Try again with the correct answers -> "You survived!" with stars and rank.
+"Knowing is not enough. You have to act under stress. This is Survive.
+Four missions: a car stuck in a blizzard, a blackout at minus twenty, hypothermia in the mountains, and frostbite on a ski lift.
+Every wrong answer costs thirty-four percent of your body heat.
+I pick a wrong answer on purpose: walking away from the car. See the heat drop, and read why: stay with your vehicle, it blocks the wind.
+Now the right moves: stay in the car, run the engine about ten minutes each hour with the exhaust pipe clear, and signal for help.
+Three mistakes, and the cold wins. Play again with the right answers: three stars, and a new rank, from Rookie to Guardian.
+We checked every lesson against the CDC, Ready.gov and the American Red Cross."
+[Keep the last sentence only while docs/SOURCES_C_EN.md is up to date. Pause on the stars. Cut.]
 
 SCENE 4 - RESPOND  (2:28 - 3:28)   Speaker: D
 Screen: Respond tab. Show each card in order. Briefly show the SOS flashing (2 seconds only), then tap to stop.
