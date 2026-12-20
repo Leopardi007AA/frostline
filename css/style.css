@@ -50,3 +50,45 @@ textarea{width:100%; min-height:120px}
 .err{border-color:#f43f5e; color:#ffb4c0}
 .soon{text-align:center; padding:40px 16px; color:var(--muted)}
 @media (prefers-reduced-motion:reduce){*{animation:none!important; transition:none!important}}
+
+/* A — shared presentation polish: responsive, accessible, and consistent across modules. */
+:root{
+  --panel:rgba(10,27,45,.78);
+  --line:rgba(173,215,245,.16);
+  --radius:20px;
+}
+body{
+  background-color:var(--bg);
+  background-image:
+    radial-gradient(ellipse 70% 42% at 50% -8%,rgba(50,150,210,.20),transparent 72%),
+    radial-gradient(ellipse 44% 36% at 100% 20%,rgba(90,112,220,.12),transparent 72%),
+    linear-gradient(180deg,#071522 0%,#06121f 58%,#081725 100%);
+}
+.top{padding-top:max(18px,env(safe-area-inset-top));padding-bottom:18px}
+.logo{filter:drop-shadow(0 0 12px rgba(92,214,255,.42))}
+.brand p{letter-spacing:.015em}
+.badge{background:rgba(6,18,31,.62);font-weight:700;letter-spacing:.025em}
+main{padding-top:10px}
+.card{
+  background:linear-gradient(145deg,rgba(16,39,60,.88),rgba(10,25,42,.82));
+  border-color:rgba(173,215,245,.15);
+  box-shadow:0 12px 34px rgba(0,0,0,.14),inset 0 1px 0 rgba(255,255,255,.035);
+}
+.btn,.bottom button,input,select,textarea{transition:background-color .18s ease,border-color .18s ease,box-shadow .18s ease,transform .18s ease}
+.btn:focus-visible,.bottom button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{
+  outline:3px solid rgba(92,214,255,.88);outline-offset:3px
+}
+.btn.primary{box-shadow:0 5px 18px rgba(92,214,255,.16)}
+.bottom{border-top-color:rgba(173,215,245,.15)}
+.bottom button{min-height:52px}
+.bottom button.active{box-shadow:inset 0 0 0 1px rgba(92,214,255,.18)}
+@media(max-width:520px){
+  .top{padding-left:15px;padding-right:15px}
+  .logo{width:32px;height:32px}
+  h1{font-size:19px;letter-spacing:.18em}
+  .brand p{max-width:245px;font-size:11px}
+  main{padding-left:12px;padding-right:12px}
+  .card{padding:14px;border-radius:17px}
+  .bottom{gap:3px;padding-left:7px;padding-right:7px}
+}
+@media(prefers-reduced-motion:reduce){.btn,.bottom button,input,select,textarea{transition:none}}

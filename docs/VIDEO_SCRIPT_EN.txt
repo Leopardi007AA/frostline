@@ -1,0 +1,56 @@
+FROSTLINE - DEMO VIDEO SCRIPT  (target length: 4:00 - 4:20, rules say 3-5 minutes)
+===========================================================================
+Fill the [BRACKETS]. Each person records THEIR scene with their own voice, live, while doing the actions on screen.
+Speak slowly and clearly. It is fine to make small mistakes: record each scene 2-3 times and keep the best.
+
+SCENE 1 - HOOK  (0:00 - 0:28)   Speaker: C
+Screen: Radar tab, Fairbanks, snow falling. Slowly zoom on the danger score.
+"Every winter, storms trap people in their cars, cut power to their homes, and push first responders to the limit.
+People do not realize how dangerous the cold is until it is too late. And when the signal drops, the apps they need disappear.
+We are [TEAM NAME], and this is FROSTLINE: a winter emergency co-pilot that helps you predict, survive and respond. Even offline."
+
+SCENE 2 - RADAR  (0:28 - 1:25)   Speaker: B
+Screen: Radar tab. Scroll slowly: score -> stat cards -> 48-hour chart -> kit list -> open Storm Lab and drag sliders to EXTREME.
+"Radar starts with real weather. This is Fairbanks, Alaska, right now.
+FROSTLINE turns temperature, wind, snow, ice and visibility into one danger score from zero to one hundred. Here it says [LEVEL].
+The wind chill shows how cold your skin really feels, and the frostbite clock tells you how fast bare skin can freeze: here, in [X] minutes.
+Below, the next forty-eight hours, with the worst moment highlighted, and a kit list that changes with the forecast.
+Now, Storm Lab. Let us bring the storm to your town. As I lower the temperature and raise the wind, the score climbs,
+the frostbite clock drops under two minutes, and the snow in the background gets heavier.
+Weather is not just a forecast. It is a decision."
+
+SCENE 3 - SURVIVE  (1:25 - 2:28)   Speaker: C
+Screen: Survive tab -> "Stranded in a blizzard" -> choose a WRONG answer on purpose (walking away) -> show warmth bar drop + explanation -> then correct answers -> end screen with stars and rank.
+"Knowing is not enough. You have to act under stress. Survive is a simulator.
+Your car is stuck in a blizzard. Every choice matters, and a wrong one makes you colder.
+I will pick a wrong answer on purpose: walking away from the car. See the warmth meter drop, and read why experts say to stay with your vehicle.
+Now the right choices: stay in the car, call once and save battery, run the engine ten minutes an hour with the exhaust pipe clear.
+At the end we get stars, a rank, and the lessons. [ONLY SAY THE NEXT SENTENCE IF YOU REALLY CHECKED: We checked every lesson against Red Cross, CDC and Ready.gov guidance.]
+There are [3 or 4] missions: blizzard, blackout, mountain hypothermia[, and frostbite]."
+
+SCENE 4 - RESPOND  (2:28 - 3:28)   Speaker: D
+Screen: Respond tab. Show each card in order. Briefly show the SOS flashing (2 seconds only), then tap to stop.
+"When things go wrong, Respond helps you act.
+One tap calls your emergency number. The SOS beacon flashes the screen in Morse code, beeps and vibrates, so rescuers can spot you at night.
+Send my status builds a message with your GPS position and the local conditions, ready to share on WhatsApp.
+Find help nearby shows hospitals, fire stations and shelters from OpenStreetMap, with directions.
+Neighbor Watch keeps a list of elderly neighbors, so nobody is forgotten in the cold.
+And for first responders, the Responder Brief creates a situation report in one tap: location, weather, danger level and the nearest hospital."
+
+SCENE 5 - OFFLINE  (3:28 - 3:55)   Speaker: A
+Screen: Phone screen recording. Swipe down, turn on AIRPLANE MODE (show it). Open the FROSTLINE icon. Play a few seconds of Survive.
+"Now the test that matters. I turn on airplane mode. FROSTLINE still opens, because it is an installable web app.
+Survive works with no signal, and the Radar shows the last saved forecast. You can install it on your phone like any other app."
+
+SCENE 6 - CLOSE  (3:55 - 4:25)   Speaker: A (all team on screen or credits)
+Screen: Title card "FROSTLINE" + team names + the site link.
+"FROSTLINE is built with plain HTML, CSS and JavaScript, Open-Meteo for weather, OpenStreetMap and Leaflet for maps, and a service worker for offline mode.
+We used Claude, an AI assistant, to generate the first version of the code from our design.
+We designed the concept, [WRITE THE TRUTH: wrote and checked the safety content, customized the modules, tested on real phones] and produced this video.
+We learned that [ONE SENTENCE FROM THE TEAM].
+Thank you for watching, and stay safe out there."
+
+TIPS
+- Turn on phone Do Not Disturb before recording. Full brightness. Battery above 50%.
+- Add captions (CapCut: Captions -> Auto captions). Judges may watch without sound.
+- No copyrighted music. If you want music, use the free library inside CapCut / YouTube Audio Library and keep it very quiet.

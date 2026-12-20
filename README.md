@@ -1,31 +1,34 @@
-# FROSTLINE - Winter Emergency Co-Pilot
+# FROSTLINE — Winter Emergency Co-Pilot
 
-Built for **Hackstead: Winterfest** (theme: Winter Emergency Services).
+Hackstead: Winterfest · Winter Emergency Services
 
-FROSTLINE helps people **predict**, **survive** and **respond** to winter emergencies, and it keeps working offline.
+FROSTLINE is an installable, mobile-first educational app that helps people prepare for, survive, and respond to winter emergencies. The app uses a modular, no-build-step architecture and is hosted on GitHub Pages.
 
-| Mode | What it does |
-|------|--------------|
-| Radar | Live weather turned into a 0-100 danger score, wind chill, frostbite clock, 48-hour timeline, personal kit list, "Storm Lab" what-if simulator |
-| Survive | Interactive survival simulator (stranded car, blackout, hypothermia) with a warmth meter and rank |
-| Respond | SOS beacon (Morse light + sound), status sharing, nearby shelters/hospitals map, Neighbor Watch, responder brief |
+## Project structure and ownership
 
-## Team
-TEAM NAME: (write it here)
+| Path | Owner | Contents |
+|---|---|---|
+| `index.html`, `manifest.json`, `icon.svg` | A — Team Leader | App entry point and install metadata |
+| `css/style.css`, `js/` and `sw.js` | A — Team Leader | Shared visual system, app shell, navigation, snow, offline support |
+| `css/radar.css`, `js/radar.js`, `js/risk.js` | B — Radar | Weather, risk score, frostbite clock, forecast, Storm Lab |
+| `css/survive.css`, `js/survive.js`, `js/scenarios.js` | C — Survive | Survival missions, warmth meter, guidance, stars and rank |
+| `css/respond.css`, `js/respond.js` | D — Respond | SOS, status sharing, nearby help, Neighbor Watch, responder brief |
+| `docs/` | Team | Devpost draft, video script, and optional Survive scenario |
 
-- A - Team Leader, release and submission:
-- B - Radar engineer:
-- C - Survive engineer and storyteller:
-- D - Respond engineer and video:
+Keep the runtime filenames and paths in `index.html` and `sw.js` aligned when changing the structure. Each role should primarily edit its own module files; shared-shell or cross-module changes should be coordinated with A.
 
-## How AI was used
-(Write the honest list here: what Claude generated, what we wrote and tested ourselves.)
+## Modes
 
-## Data and sources
-- Weather: Open-Meteo (open-meteo.com)
-- Maps and places: OpenStreetMap, Overpass API, Leaflet
-- Wind chill and frostbite thresholds: Environment Canada / US National Weather Service wind chill index
-- Safety content: Red Cross, CDC, Ready.gov winter weather guidance
+- **RADAR:** live weather, a 0–100 danger score, wind chill, frostbite clock, 48-hour outlook, equipment checklist, and Storm Lab.
+- **SURVIVE:** interactive winter-emergency scenarios with explanations, a warmth meter, stars, and rank. Designed to work offline.
+- **RESPOND:** SOS beacon, location/status message, nearby-help map, Neighbor Watch, and responder brief.
 
-## Run it
-No build step. Open `index.html`, or use GitHub Pages.
+## Run and deploy
+
+There is no build step. Open `index.html` through a local HTTP server or visit the GitHub Pages site. GitHub Pages should deploy from the `main` branch and `/ (root)`.
+
+## Data, safety, and AI transparency
+
+Weather: Open-Meteo. Maps and places: OpenStreetMap, Overpass API, and Leaflet. FROSTLINE is an educational project, not an emergency service. In a real emergency, call your local emergency number. Do not use demo controls to place real emergency calls.
+
+Complete the team contribution and AI-use statements truthfully before submission. The draft templates are in `docs/DEVPOST_TEXT_EN.txt` and `docs/VIDEO_SCRIPT_EN.txt`; replace all bracketed placeholders and remove any claims the team has not personally verified.

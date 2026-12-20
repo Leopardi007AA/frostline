@@ -1,0 +1,49 @@
+FROSTLINE - DEVPOST SUBMISSION TEXT
+===================================
+Replace every [BRACKET]. Delete this header. Paste the rest into the "Project story / About" field.
+
+PROJECT NAME:  FROSTLINE
+TAGLINE:       Winter emergency co-pilot that works even offline
+
+## Inspiration
+Winter emergencies are dangerous because they combine cold, ice, darkness and isolation: cars stuck in blizzards, homes without power, people living alone. Most apps only show a forecast, and none of them keep working when the network fails. We wanted one simple tool that helps people prepare, make the right decisions under stress, and get help.
+
+## What it does
+FROSTLINE has three modes:
+- RADAR: live weather becomes a 0-100 danger score, wind chill, a frostbite clock (how fast bare skin can freeze), a 48-hour risk timeline and a kit checklist that adapts to the forecast. "Storm Lab" lets anyone simulate a storm with sliders, and the snowfall in the background reacts to the real danger level.
+- SURVIVE: an interactive survival simulator. You face a stranded car in a blizzard, a blackout at -20 C and a hypothermia emergency on a mountain. Every wrong choice lowers a warmth meter; every answer is explained, and you earn stars and a rank.
+- RESPOND: an SOS beacon (Morse-code light, sound and vibration), one-tap status messages with GPS and conditions, a map of nearby hospitals, fire stations and shelters, a Neighbor Watch checklist for vulnerable neighbors, and a Responder Brief: a ready-made situation report for first responders.
+It is a web app you can install on your phone, and Survive plus the last forecast keep working with no internet.
+
+## How we built it
+Plain HTML, CSS and JavaScript (no framework, no build step), hosted on GitHub Pages.
+- Weather and city search: Open-Meteo API.
+- Maps and places: OpenStreetMap, the Overpass API and Leaflet.
+- Browser features: Geolocation, Web Audio, Vibration, Web Share, Wake Lock and a Service Worker for offline use.
+- Danger score: wind chill index (Environment Canada / US NWS formula), official frostbite risk bands, plus snowfall, gusts, freezing rain and visibility.
+The code is split into independent modules, so four teammates could work in parallel without conflicts.
+
+## What we made ourselves and what AI did
+[WRITE THE TRUTH. Example to adapt:]
+We used Claude (an AI assistant from Anthropic) to generate the first version of the code from our design brief and module specification.
+Our team: [A: ...]. [B: ...]. [C: ...]. [D: ...].
+For example: we designed the concept and the three modes, researched and fact-checked the survival content against Red Cross, CDC and Ready.gov guidance, customized thresholds, texts and scenarios, tested everything on real phones, and wrote the script and recorded the demo video.
+
+## Challenges we ran into
+[FILL IN with 2-3 real problems, e.g. making the app work offline, getting GPS permissions on phones, making the page readable on small screens, coordinating four people in one repository.]
+
+## Accomplishments that we're proud of
+- One app that covers prepare, survive and respond for people, communities and first responders.
+- It works on a phone with no install and keeps working offline.
+- [ADD something real you are proud of.]
+
+## What we learned
+[EACH TEAMMATE: 1 sentence.]
+
+## What's next
+Official weather alert feeds, more languages, more scenarios, and a community check-in network with a backend so neighbors can see who has been contacted.
+
+## Safety note
+FROSTLINE is an educational project. In a real emergency, call your local emergency number first.
+
+BUILT WITH (tags):  html5, css3, javascript, open-meteo, openstreetmap, leaflet, overpass-api, service-worker, github-pages, claude

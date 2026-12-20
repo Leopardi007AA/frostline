@@ -1,0 +1,27 @@
+/* FROSTLINE - Survive styles (owner: C) */
+.sv-rank h2{margin:2px 0; font-size:28px; background:linear-gradient(90deg,var(--accent),var(--accent2)); -webkit-background-clip:text; background-clip:text; color:transparent}
+.sv-mission{display:flex; align-items:center; gap:14px}
+.sv-ico{font-size:38px}
+.sv-txt{flex:1}
+.sv-txt h3{margin:0}
+.sv-txt p{margin:2px 0}
+.sv-stars{color:#facc15; letter-spacing:3px; font-size:18px}
+.sv-stars.big{font-size:34px; margin:6px 0}
+.sv-big{font-size:56px}
+.sv-intro,.sv-end{text-align:center}
+.sv-intro .row,.sv-end .row{justify-content:center}
+.sv-meter{display:flex; align-items:center; gap:10px; margin-bottom:12px}
+.sv-meter span{font-size:13px; color:var(--muted)}
+.sv-bar{flex:1; height:14px; border-radius:99px; background:rgba(255,255,255,.12); overflow:hidden}
+.sv-bar i{display:block; height:100%; border-radius:99px; transition:width .6s ease, background .6s}
+.sv-q{font-size:20px; margin:4px 0 14px}
+.sv-opt{display:block; width:100%; text-align:left; margin:0 0 10px; padding:14px; border-radius:14px; border:1px solid var(--line); background:rgba(255,255,255,.07); color:var(--text); font-size:15px; line-height:1.35; cursor:pointer; transition:.15s}
+.sv-opt:hover:not(:disabled){background:rgba(255,255,255,.15)}
+.sv-opt.good{border-color:#4ade80; background:rgba(74,222,128,.18)}
+.sv-opt.bad{border-color:#f43f5e; background:rgba(244,63,94,.2)}
+.sv-opt:disabled{cursor:default; color:var(--text)}
+.sv-fb{padding:12px 14px; border-radius:12px; margin:6px 0 12px; font-size:14px; line-height:1.45}
+.sv-fb.good{background:rgba(74,222,128,.14)} .sv-fb.bad{background:rgba(244,63,94,.16)}
+.sv-less{text-align:left; padding-left:20px; line-height:1.5; font-size:14px}
+.sv-end.dead{border-color:#f43f5e; box-shadow:0 0 40px -10px #f43f5e}
+.sv-end.win{border-color:#4ade80; box-shadow:0 0 40px -10px #4ade80}

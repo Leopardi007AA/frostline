@@ -1,0 +1,24 @@
+/* FROSTLINE - Radar styles (owner: B) */
+.rd-hero{display:flex; gap:18px; align-items:center; border-color:var(--lv); box-shadow:0 0 40px -10px var(--lv)}
+.rd-ring{width:150px; height:150px; flex:none}
+.rd-track{fill:none; stroke:rgba(255,255,255,.12); stroke-width:10}
+.rd-fill{fill:none; stroke:var(--lv); stroke-width:10; stroke-linecap:round; transition:stroke-dasharray .9s ease}
+.rd-score{fill:#fff; font-size:34px; font-weight:800}
+.rd-of{fill:var(--muted); font-size:10px}
+.rd-level{font-size:30px; font-weight:900; letter-spacing:.12em; color:var(--lv)}
+.rd-place{color:var(--muted); font-size:14px; margin-bottom:6px}
+.rd-head{font-size:17px; font-weight:700; margin:6px 0}
+.rd-info p{margin:4px 0}
+.rd-stat{display:flex; flex-direction:column; gap:4px; margin:0; padding:12px}
+.rd-stat span{font-size:12px; color:var(--muted)}
+.rd-stat b{font-size:19px}
+#rdStats{margin-bottom:14px}
+.rd-chart{width:100%; height:auto; display:block; margin:8px 0}
+.rd-tick{fill:var(--muted); font-size:9px}
+.rd-item{display:flex; align-items:flex-start; gap:10px; padding:8px 0; border-top:1px solid var(--line); cursor:pointer}
+.rd-item input{width:20px; height:20px; margin-top:1px; flex:none}
+.rd-lab summary{cursor:pointer; font-size:16px}
+.rd-lab label{display:block; margin:14px 0 0; font-size:14px}
+.rd-lab input[type=range]{width:100%; margin-top:6px}
+.rd-chk{display:flex!important; align-items:center; gap:8px}
+@media (max-width:520px){.rd-hero{flex-direction:column; text-align:center}}

@@ -1,0 +1,17 @@
+/* FROSTLINE - Respond styles (owner: D) */
+.rs-sos{position:fixed; inset:0; z-index:50; background:#000; display:flex; align-items:center; justify-content:center; cursor:pointer; transition:background 0s}
+.rs-sos.on{background:#fff}
+.rs-sos-msg{display:flex; flex-direction:column; align-items:center; gap:8px; color:#fff; mix-blend-mode:difference; text-align:center}
+.rs-sos-msg b{font-size:84px; letter-spacing:.2em}
+.rs-sos-msg span{font-size:16px}
+.rs-map{height:300px; border-radius:14px; margin:12px 0; overflow:hidden; border:1px solid var(--line)}
+.rs-map[hidden]{display:none}
+.rs-help{display:flex; align-items:center; gap:12px; padding:10px 0; border-top:1px solid var(--line)}
+.rs-help>div{flex:1}
+.rs-help .btn{padding:8px 14px; text-decoration:none}
+.rs-dot{width:14px; height:14px; border-radius:50%; flex:none}
+.rs-nb input{width:20px; height:20px}
+a.btn{text-decoration:none; display:inline-block}
+#rsMsg,#rsBriefTxt{margin-top:10px}
+#rsBriefTxt{min-height:210px; font-family:ui-monospace,Menlo,Consolas,monospace; font-size:13px}
+[hidden]{display:none!important}
