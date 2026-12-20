@@ -1,4 +1,4 @@
-FROSTLINE - DEMO VIDEO SCRIPT  (target length: 4:00 - 4:20, rules say 3-5 minutes)
+FROSTLINE - DEMO VIDEO SCRIPT  (target length: 4:00 - 4:20; confirm the event's current limit)
 ===========================================================================
 Fill the [BRACKETS]. Each person records THEIR scene with their own voice, live, while doing the actions on screen.
 Speak slowly and clearly. It is fine to make small mistakes: record each scene 2-3 times and keep the best.
@@ -8,15 +8,15 @@ Screen: Radar tab, Fairbanks, snow falling. Slowly zoom on the danger score.
 "January. Minus fifteen degrees. The road home is gone under the snow.
 Somewhere in the storm, a car is stuck, and the battery is dying.
 Every winter, storms like this catch people, families and rescue teams by surprise.
-What if your phone could see the danger before you do, and teach you what to do when it hits?
-This is FROSTLINE: predict, survive and respond. Even offline."
+What if one place could bring a weather-based hazard indicator, safety scenarios and response tools together?
+This is FROSTLINE: explore the conditions, learn and prepare to respond."
 [Pause 1 second. Cut to scene 2.]
 
 SCENE 2 - RADAR  (0:28 - 1:25)   Speaker: B
 Screen: Radar tab. Scroll slowly: score -> stat cards -> 48-hour chart -> kit list -> open Storm Lab and drag sliders to EXTREME.
-"Radar starts with real weather. This is Fairbanks, Alaska, right now.
-FROSTLINE turns temperature, wind, snow, ice and visibility into one danger score from zero to one hundred. Here it says [LEVEL].
-The wind chill shows how cold your skin really feels, and the frostbite clock tells you how fast bare skin can freeze: here, in [X] minutes.
+"Radar starts with weather data. This example is Fairbanks, Alaska.
+FROSTLINE combines selected weather inputs into a project-defined hazard indicator from zero to one hundred. Here it says [LEVEL]. This is an educational heuristic, not an official alert or validated prediction.
+Wind chill and frostbite-risk bands provide context; they are not a personal medical forecast. Here the interface displays [X] minutes [verify the displayed value and source before recording].
 Below, the next forty-eight hours, with the worst moment highlighted, and a kit list that changes with the forecast.
 Now, Storm Lab. Let us bring the storm to your town. As I lower the temperature and raise the wind, the score climbs,
 the frostbite clock drops under two minutes, and the snow in the background gets heavier.
@@ -35,17 +35,16 @@ We checked every lesson against the CDC, Ready.gov and the American Red Cross."
 
 SCENE 4 - RESPOND  (2:28 - 3:28)   Speaker: D
 Screen: Respond tab. Show each card in order. Briefly show the SOS flashing (2 seconds only), then tap to stop.
-"When things go wrong, Respond helps you act.
-One tap calls your emergency number. The SOS beacon flashes the screen in Morse code, beeps and vibrates, so rescuers can spot you at night.
+"When things go wrong, Respond collects a few response tools.
+The emergency-number link opens the phone dialer. The SOS beacon flashes the screen in Morse code, beeps and vibrates; it is not a guaranteed way to alert rescuers.
 Send my status builds a message with your GPS position and the local conditions, ready to share on WhatsApp.
 Find help nearby shows hospitals, fire stations and shelters from OpenStreetMap, with directions.
-Neighbor Watch keeps a list of elderly neighbors, so nobody is forgotten in the cold.
+Neighbor Watch keeps a checklist on this device for people you choose to check on.
 And for first responders, the Responder Brief creates a situation report in one tap: location, weather, danger level and the nearest hospital."
 
 SCENE 5 - OFFLINE  (3:28 - 3:55)   Speaker: A
 Screen: Phone screen recording. Swipe down, turn on AIRPLANE MODE (show it). Open the FROSTLINE icon. Play a few seconds of Survive.
-"Now the test that matters. I turn on airplane mode. FROSTLINE still opens, because it is an installable web app.
-Survive works with no signal, and the Radar shows the last saved forecast. You can install it on your phone like any other app."
+"After the app shell has loaded and been cached, the survival scenarios are designed to remain available offline. Radar may show a previously saved forecast; live weather, search, maps and nearby-place lookup need a connection. Install options vary by browser. [Show this airplane-mode test only after recording it successfully on the actual demo device.]"
 
 SCENE 6 - CLOSE  (3:55 - 4:25)   Speaker: A (all team on screen or credits)
 Screen: Title card "FROSTLINE" + team names + the site link.

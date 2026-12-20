@@ -11,8 +11,8 @@
       Not:  don't / can't / it's / you're
    2. Each step has exactly 3 answers. "correct" is the
       position of the right answer: 0, 1 or 2.
-   3. Every text here was checked against CDC, Ready.gov and
-      American Red Cross pages (list in docs/FONTI_C.md).
+   3. Source notes for the current lessons are in
+      docs/SOURCES_C_EN.md; re-check them when editing advice.
    ============================================================ */
 
 window.FROSTLINE_SCENARIOS = [
