@@ -1,0 +1,81 @@
+[server] HTTP ready
+[RUN] Six Respond cards and safety copy; no emergency call clicked
+[PASS] Six Respond cards and safety copy; no emergency call clicked
+[RUN] Respond navigation isolates the active tab (integration)
+[FAIL] Respond navigation isolates the active tab (integration)
+Inactive Survive tab is visible above Respond: [{"id":"tab-radar","classes":"tab","display":"none","height":0},{"id":"tab-survive","classes":"tab sv","display":"flex","height":722},{"id":"tab-respond","classes":"tab active","display":"block","height":1538}]
+
+true !== false
+
+[RUN] Emergency number changes, valid options, link and reload persistence
+[PASS] Emergency number changes, valid options, link and reload persistence
+[RUN] Malformed saved number and non-array neighbors fall back safely
+[PASS] Malformed saved number and non-array neighbors fall back safely
+[RUN] Invalid JSON local storage is contained
+[PASS] Invalid JSON local storage is contained
+[RUN] Malformed neighbor entries sanitized; legacy/date labels and limits
+[PASS] Malformed neighbor entries sanitized; legacy/date labels and limits
+[RUN] Status GPS and Radar weather provenance; editable draft screenshot
+[PASS] Status GPS and Radar weather provenance; editable draft screenshot
+[RUN] Status GPS denied produces honest manual-location draft
+[PASS] Status GPS denied produces honest manual-location draft
+[RUN] Status GPS timeout produces honest manual-location draft
+[PASS] Status GPS timeout produces honest manual-location draft
+[RUN] Status GPS unavailable produces honest manual-location draft
+[PASS] Status GPS unavailable produces honest manual-location draft
+[RUN] Status GPS invalid produces honest manual-location draft
+[PASS] Status GPS invalid produces honest manual-location draft
+[RUN] Status GPS out-of-order OK → HELP; latest request wins and sharing hidden while pending
+[PASS] Status GPS out-of-order OK → HELP; latest request wins and sharing hidden while pending
+[RUN] Simulation explicitly labeled in status and brief through real Storm Lab
+[PASS] Simulation explicitly labeled in status and brief through real Storm Lab
+[RUN] Offline cached weather marked in status
+[PASS] Offline cached weather marked in status
+[RUN] Editable WhatsApp encoding, native-share boundary, empty-draft controls
+[PASS] Editable WhatsApp encoding, native-share boundary, empty-draft controls
+[RUN] Real Chromium clipboard success
+[PASS] Real Chromium clipboard success
+[RUN] Clipboard rejection falls back to real execCommand copy and cleans temporary textarea
+[PASS] Clipboard rejection falls back to real execCommand copy and cleans temporary textarea
+[RUN] Clipboard total failure gives manual-copy guidance
+[PASS] Clipboard total failure gives manual-copy guidance
+[RUN] Unavailable share falls back to clipboard; share cancel is not an error
+[PASS] Unavailable share falls back to clipboard; share cancel is not an error
+[RUN] SOS steady light, dialog focus, Tab trap, no duplicates, Escape and cleanup screenshot
+[PASS] SOS steady light, dialog focus, Tab trap, no duplicates, Escape and cleanup screenshot
+[RUN] SOS stop button and late wake-lock resolution release cleanly
+[PASS] SOS stop button and late wake-lock resolution release cleanly
+[RUN] SOS pagehide cleanup (browser event) and reduced-motion defaults
+[PASS] SOS pagehide cleanup (browser event) and reduced-motion defaults
+[RUN] Map Radar center and real Leaflet rendering, sorted list, invalid entries and escaped OSM names
+[PASS] Map Radar center and real Leaflet rendering, sorted list, invalid entries and escaped OSM names
+[RUN] Map GPS center distinctly labeled; brief excludes different GPS-center results
+[PASS] Map GPS center distinctly labeled; brief excludes different GPS-center results
+[RUN] Map regional endpoint failure succeeds through global fallback fixture
+[PASS] Map regional endpoint failure succeeds through global fallback fixture
+[RUN] Map HTTP failure never reuses another center
+[PASS] Map HTTP failure never reuses another center
+[RUN] Map empty results honest message
+[PASS] Map empty results honest message
+[RUN] Map malformed response gives recoverable error
+[PASS] Map malformed response gives recoverable error
+[RUN] Map overlapping Radar → GPS HTTP searches; latest center wins
+[PASS] Map overlapping Radar → GPS HTTP searches; latest center wins
+[RUN] Map pending GPS → Radar race; old GPS cannot replace selected center
+[PASS] Map pending GPS → Radar race; old GPS cannot replace selected center
+[RUN] Map same-center cache works offline and HTTP failure; cache expiry enforced
+[PASS] Map same-center cache works offline and HTTP failure; cache expiry enforced
+[RUN] Brief selected-center provenance, facilities, checked-today count, copy and screenshot
+[PASS] Brief selected-center provenance, facilities, checked-today count, copy and screenshot
+[RUN] Radar location change invalidates map and brief excludes old center
+[PASS] Radar location change invalidates map and brief excludes old center
+[RUN] Neighbors add via button/Enter, trim/empty handling, check, reset, remove, focus and persistence
+[PASS] Neighbors add via button/Enter, trim/empty handling, check, reset, remove, focus and persistence
+[RUN] Neighbor XSS strings render as text before and after reload
+[PASS] Neighbor XSS strings render as text before and after reload
+[RUN] Neighbor cap 50 and old check date excluded from today brief
+[PASS] Neighbor cap 50 and old check date excluded from today brief
+[RUN] Mobile widths 320/360/390/414/768: no horizontal document overflow in populated Role D
+[PASS] Mobile widths 320/360/390/414/768: no horizontal document overflow in populated Role D
+[summary] {"total":37,"passed":36,"failed":1}
+[evidence] /home/ubuntu/work/frostline/docs/tests/results.json

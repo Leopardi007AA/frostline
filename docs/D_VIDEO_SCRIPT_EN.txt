@@ -1,0 +1,59 @@
+FROSTLINE - ROLE D / SCENE 4: RESPOND
+Duration: exactly 60 seconds. Speaker: D, using D's own recorded voice.
+Local clip: 00:00-01:00. Shared video placement: 02:28-03:28.
+This D-owned replacement covers scene 4 only. The shared VIDEO_SCRIPT_EN.txt remains unchanged.
+
+RECORDING RULES
+Do not tap or otherwise activate Call. Change only the number selector and show its label. Italy: 112 general emergency; 118 medical emergency.
+Use fictional neighbor details. Hide personal coordinates and notifications in the final edit. Do not send messages to real contacts during recording.
+Show the photosensitivity warning BEFORE any flashing. The entire SOS overlay shot must last no more than TWO seconds, including transitions. Stop SOS immediately. Do not repeat the shot, slow it down, or use a flashing transition.
+If the operator or anyone nearby is photosensitive, leave Flash screen OFF and record steady light instead. The same two-second shot limit applies. A warning and a short shot do not make flashing safe for everyone.
+Show optional sound/vibration settings without promising device support. iPhone Safari vibration is not supported by the implementation's stated platform guidance.
+Prepare Radar weather and a same-location places search before the take. Do not hide errors or present empty/cached results as fresh. Use edits between cards to fit the timing; never speed up safety warnings.
+
+00:00-00:07 | EMERGENCY CALL (function 1)
+SCREEN: Respond tab. Show the Emergency call card. Select 112, then 118; let the button label update. Never activate Call.
+VOICE: "Respond has six tools. Choose an emergency number; don't tap Call in this demo."
+OVERLAY: "Italy: 112 general emergency / 118 medical emergency. Demo: DO NOT CALL."
+
+00:07-00:12 | SOS WARNING (function 2, preparation)
+SCREEN: Hold on the SOS card and its warning, with no flashing yet. Show the Flash screen option; turn it off for a steady-light take if needed.
+VOICE: "Photosensitivity warning: flashing light. Use steady light if sensitive."
+OVERLAY: "PHOTOSENSITIVITY WARNING: FLASHING LIGHT. Steady-light alternative available."
+
+00:12-00:14 | SOS SHOT - TWO-SECOND MAXIMUM
+SCREEN: Start the beacon. Show its local light signal for at most two seconds, then tap Stop SOS or the overlay to stop. If flashing is inappropriate, use steady light instead. No second SOS shot.
+VOICE: None; keep the optional beacon sound low.
+CAPTION / OVERLAY: "[Local SOS beacon - no emergency alert]"
+Keep the photosensitivity warning visible throughout this shot.
+
+00:14-00:19 | SOS STOPPED
+SCREEN: Show the normal SOS card and the "SOS stopped." notice. No flashing remains.
+VOICE: "SOS is a local beacon, not an alert to rescuers."
+
+00:19-00:30 | SEND MY STATUS (function 3)
+SCREEN: Tap I'm OK. Show the prepared, editable draft after GPS resolves, or show the honest GPS-unavailable message. Highlight the separate GPS line and Radar weather location/time. Show Share, WhatsApp and Copy controls without sending to a contact.
+VOICE: "Status drafts label your GPS fix separately from selected Radar weather. Review before sharing; nothing is sent automatically."
+OVERLAY: "GPS position != selected Radar weather. Review the draft."
+
+00:30-00:42 | FIND HELP NEARBY (function 4)
+SCREEN: Show Near radar location and Near me (GPS) as separate search choices. Show the current results/list, search-center label and search time. Keep cached/offline labels visible if present. Show a Go link without claiming a route is safe. Map tiles and directions require internet.
+VOICE: "Nearby help uses OpenStreetMap around Radar or GPS. Distances are straight-line; mapped places, including weather shelters, may be closed or unheated."
+OVERLAY: "Mapped != verified open, heated, accessible or suitable."
+
+00:42-00:49 | NEIGHBOR WATCH (function 5)
+SCREEN: Add fictional "Demo neighbor" with consent assumed only for this fictional example. Check it and show the dated timestamp and device-storage notice. Never show a real vulnerable person's details.
+VOICE: "Neighbor Watch stores dated checks on this device, when storage is available."
+OVERLAY: "Check only when safe. Use consented details; names stay on this device."
+
+00:49-01:00 | RESPONDER BRIEF (function 6)
+SCREEN: Use a places search near the selected Radar location, then Generate brief. Show "Location source: selected Radar location, NOT a live GPS fix", weather time and any simulation/cached labels. Show matching mapped facilities if returned, or the honest no-matching-results text. End on the draft/availability warning; show Copy brief without dispatching anything.
+VOICE: "The brief uses the selected Radar location. Matching mapped results can be included; availability is unverified. This is a draft, not emergency dispatch."
+OVERLAY: "Selected Radar location. Matching mapped results only. Draft, not dispatch."
+CUT at 01:00 to A's offline scene.
+
+EDITING AND STATUS
+D_CAPTIONS_EN.srt uses local timestamps from 00:00:00,000 to 00:01:00,000. Import it on this 60-second clip; if importing on the full timeline, offset all cues by 00:02:28,000. Do not apply both offsets.
+The warning must be large and readable before and during the SOS shot. If captions obscure it, reposition the captions instead of removing the warning.
+Rehearse D's own voice against these slots; keep the final clip at 60 seconds. Validate captions against the recorded take before export.
+This is a recording-ready plan, not a recorded video. Physical-phone testing, D's voice recording, team clips, final edit and YouTube upload are pending.

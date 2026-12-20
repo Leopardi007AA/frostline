@@ -1,0 +1,61 @@
+1
+00:00:00,260 --> 00:00:02,800
+When things go wrong, Respond helps you act.
+
+2
+00:00:02,800 --> 00:00:05,220
+Choose your emergency number.
+
+3
+00:00:05,220 --> 00:00:07,720
+During this demo, we never place a real call.
+
+4
+00:00:07,720 --> 00:00:12,540
+The SOS beacon uses Morse code with optional sound and
+vibration.
+
+5
+00:00:12,540 --> 00:00:18,580
+Flashing light can be unsafe, so steady light is available,
+and stop ends the beacon immediately.
+
+6
+00:00:18,580 --> 00:00:22,100
+Send My Status prepares a message with GPS.
+
+7
+00:00:22,100 --> 00:00:28,080
+Radar weather is labeled separately, so another city's
+forecast is never presented as your local conditions.
+
+8
+00:00:28,080 --> 00:00:32,180
+Review it, then share, copy, or use WhatsApp.
+
+9
+00:00:32,180 --> 00:00:37,120
+Find Help Nearby searches mapped hospitals, fire stations, and
+shelters.
+
+10
+00:00:37,120 --> 00:00:42,000
+Straight line distances and map data are not a guarantee that
+a place is open or safe.
+
+11
+00:00:42,000 --> 00:00:45,100
+Neighbor Watch saves local checks with dates.
+
+12
+00:00:45,100 --> 00:00:49,820
+Finally, generate a situation report for the selected radar
+location.
+
+13
+00:00:49,820 --> 00:00:52,500
+It includes only matching search results.
+
+14
+00:00:52,500 --> 00:00:56,320
+This is an educational tool, not an emergency dispatch system.

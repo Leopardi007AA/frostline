@@ -1,0 +1,77 @@
+{
+  "duration": 56.64,
+  "language": "eng",
+  "segments": [
+    {
+      "start": 0.26,
+      "end": 2.8,
+      "text": "When things go wrong, Respond helps you act."
+    },
+    {
+      "start": 2.8,
+      "end": 5.22,
+      "text": "Choose your emergency number."
+    },
+    {
+      "start": 5.22,
+      "end": 7.72,
+      "text": "During this demo, we never place a real call."
+    },
+    {
+      "start": 7.72,
+      "end": 12.54,
+      "text": "The SOS beacon uses Morse code with optional sound and vibration."
+    },
+    {
+      "start": 12.54,
+      "end": 18.58,
+      "text": "Flashing light can be unsafe, so steady light is available, and stop ends the beacon immediately."
+    },
+    {
+      "start": 18.58,
+      "end": 22.1,
+      "text": "Send My Status prepares a message with GPS."
+    },
+    {
+      "start": 22.1,
+      "end": 28.08,
+      "text": "Radar weather is labeled separately, so another city's forecast is never presented as your local conditions."
+    },
+    {
+      "start": 28.08,
+      "end": 32.18,
+      "text": "Review it, then share, copy, or use WhatsApp."
+    },
+    {
+      "start": 32.18,
+      "end": 37.12,
+      "text": "Find Help Nearby searches mapped hospitals, fire stations, and shelters."
+    },
+    {
+      "start": 37.12,
+      "end": 42,
+      "text": "Straight line distances and map data are not a guarantee that a place is open or safe."
+    },
+    {
+      "start": 42,
+      "end": 45.1,
+      "text": "Neighbor Watch saves local checks with dates."
+    },
+    {
+      "start": 45.1,
+      "end": 49.82,
+      "text": "Finally, generate a situation report for the selected radar location."
+    },
+    {
+      "start": 49.82,
+      "end": 52.5,
+      "text": "It includes only matching search results."
+    },
+    {
+      "start": 52.5,
+      "end": 56.32,
+      "text": "This is an educational tool, not an emergency dispatch system."
+    }
+  ],
+  "full_text": "When things go wrong, Respond helps you act. Choose your emergency number. During this demo, we never place a real call. The SOS beacon uses Morse code with optional sound and vibration. Flashing light can be unsafe, so steady light is available, and stop ends the beacon immediately. Send My Status prepares a message with GPS. Radar weather is labeled separately, so another city's forecast is never presented as your local conditions. Review it, then share, copy, or use WhatsApp. Find Help Nearby searches mapped hospitals, fire stations, and shelters. Straight line distances and map data are not a guarantee that a place is open or safe. Neighbor Watch saves local checks with dates. Finally, generate a situation report for the selected radar location. It includes only matching search results. This is an educational tool, not an emergency dispatch system."
+}

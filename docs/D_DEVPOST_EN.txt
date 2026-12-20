@@ -1,0 +1,25 @@
+ROLE D CONTRIBUTION - RESPOND
+
+The shared FROSTLINE repository was already live and contained six basic Respond tools. For role D, I used Manus to inspect that implementation, complete corrections, test browser behavior and prepare demonstration materials. The runtime changes are limited to js/respond.js and css/respond.css; A/B/C source files and their shared script scenes are unchanged.
+
+Respond now distinguishes GPS position from weather for the selected Radar location. Status drafts include observation/model time and simulation/offline labels. Only the latest asynchronous request can update the message. Sharing is explicit, WhatsApp reflects edited text, and copying has a browser fallback.
+
+Nearby help supports Radar and GPS search centers, regional Overpass endpoints and a global fallback. Results carry their center and search time, with straight-line distances and a same-center local cache. Stale or mismatched results are excluded from the situation report. OpenStreetMap shelters are described as mapped weather shelters; opening, heating and suitability are not guaranteed.
+
+The SOS beacon has a photosensitivity warning, a steady-light alternative, optional audio/vibration and an explicit Stop control. Escape, focus handling and lifecycle cleanup are included. The emergency menu adds Italy's 118 medical emergency alongside 112. No emergency call was placed in testing or recording.
+
+Neighbor Watch supports local dated checks, reset and removal, plus a visible storage-failure notice. The responder brief clearly uses the selected Radar location and includes only matching mapped results. A CSS integration guard prevents inactive Survive content from appearing above Respond without changing Survive's active view.
+
+VERIFICATION AND VIDEO
+
+The final Chromium regression suite passed 37 of 37 checks. It tests the real app UI while isolating external network, GPS and hardware boundaries with fixtures. Separately, real Open-Meteo and regional Overpass requests were checked. The Europe lookup returned 561 mapped elements around Milano. These checks do not establish actual facility availability or physical-phone behavior.
+
+The role-D package includes test evidence, four fixture screenshots, real-screen demonstration screenshots, a 60-second English scene script, timed captions, sources and an Italian handoff. The Respond browser-demo clip uses disclosed AI narration (Charon) and emulated GPS at a public city center. It is a draft for integration, not my personal recorded voice or the completed team video. The SOS shot uses steady light and is shorter than two seconds.
+
+AI ASSISTANCE
+
+Manus inspected the guide and repository, developed these corrections, wrote and ran browser tests, prepared documentation, recorded the browser demo and generated its demonstration narration. The team must review the implementation and verify safety wording and physical-device behavior before submission. The original role-D guide attributes the base code to Claude; that attribution is reported from the guide, not independently verified here. Each teammate should describe only work they actually performed.
+
+REMAINING TEAM WORK
+
+Physical Android/iPhone checks, D's own-voice recording, A/B/C clips, full video assembly, YouTube login/upload and delivery of the final video link to A remain pending. The draft must not be presented as a completed real-phone test or a published final submission.

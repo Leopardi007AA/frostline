@@ -1,0 +1,943 @@
+{
+  "role": "D only",
+  "startedAt": "2026-12-20T11:23:00.018Z",
+  "baseUrl": "http://127.0.0.1:3000",
+  "methodology": "Real loaded HTML/CSS/JS; blocked service workers; fixture external Open-Meteo/Overpass/OSM tiles; externally mocked GPS and hardware/share APIs. No app source modifications.",
+  "fixtureCoordinates": {
+    "radar": [
+      64.8378,
+      -147.7164
+    ],
+    "gps": [
+      45.4642,
+      9.19
+    ]
+  },
+  "sourceHashes": {
+    "http://127.0.0.1:3000/css/respond.css": "3ca7271ef652910a2fb24a2cae136487f06d2f9caab7afc5be2a48fa5a721e07",
+    "http://127.0.0.1:3000/js/respond.js": "348caaf92e992022ff6f158b7d6f7dd4ef348a1b046370704620a72ee3c22a9b"
+  },
+  "tests": [
+    {
+      "name": "Six Respond cards and safety copy; no emergency call clicked",
+      "status": "passed",
+      "durationMs": 463
+    },
+    {
+      "name": "Respond navigation isolates the active tab (integration)",
+      "status": "passed",
+      "durationMs": 407
+    },
+    {
+      "name": "Emergency number changes, valid options, link and reload persistence",
+      "status": "passed",
+      "durationMs": 510
+    },
+    {
+      "name": "Malformed saved number and non-array neighbors fall back safely",
+      "status": "passed",
+      "durationMs": 264
+    },
+    {
+      "name": "Invalid JSON local storage is contained",
+      "status": "passed",
+      "durationMs": 259
+    },
+    {
+      "name": "Malformed neighbor entries sanitized; legacy/date labels and limits",
+      "status": "passed",
+      "durationMs": 306
+    },
+    {
+      "name": "Status GPS and Radar weather provenance; editable draft screenshot",
+      "status": "passed",
+      "durationMs": 1543
+    },
+    {
+      "name": "Status GPS denied produces honest manual-location draft",
+      "status": "passed",
+      "durationMs": 471
+    },
+    {
+      "name": "Status GPS timeout produces honest manual-location draft",
+      "status": "passed",
+      "durationMs": 444
+    },
+    {
+      "name": "Status GPS unavailable produces honest manual-location draft",
+      "status": "passed",
+      "durationMs": 455
+    },
+    {
+      "name": "Status GPS invalid produces honest manual-location draft",
+      "status": "passed",
+      "durationMs": 432
+    },
+    {
+      "name": "Status GPS out-of-order OK → HELP; latest request wins and sharing hidden while pending",
+      "status": "passed",
+      "durationMs": 604
+    },
+    {
+      "name": "Simulation explicitly labeled in status and brief through real Storm Lab",
+      "status": "passed",
+      "durationMs": 1128
+    },
+    {
+      "name": "Offline cached weather marked in status",
+      "status": "passed",
+      "durationMs": 453
+    },
+    {
+      "name": "Editable WhatsApp encoding, native-share boundary, empty-draft controls",
+      "status": "passed",
+      "durationMs": 391
+    },
+    {
+      "name": "Real Chromium clipboard success",
+      "status": "passed",
+      "durationMs": 441
+    },
+    {
+      "name": "Clipboard rejection falls back to real execCommand copy and cleans temporary textarea",
+      "status": "passed",
+      "durationMs": 389
+    },
+    {
+      "name": "Clipboard total failure gives manual-copy guidance",
+      "status": "passed",
+      "durationMs": 386
+    },
+    {
+      "name": "Unavailable share falls back to clipboard; share cancel is not an error",
+      "status": "passed",
+      "durationMs": 774
+    },
+    {
+      "name": "SOS steady light, dialog focus, Tab trap, no duplicates, Escape and cleanup screenshot",
+      "status": "passed",
+      "durationMs": 1859
+    },
+    {
+      "name": "SOS stop button and late wake-lock resolution release cleanly",
+      "status": "passed",
+      "durationMs": 1006
+    },
+    {
+      "name": "SOS pagehide cleanup (browser event) and reduced-motion defaults",
+      "status": "passed",
+      "durationMs": 649
+    },
+    {
+      "name": "Map Radar center and real Leaflet rendering, sorted list, invalid entries and escaped OSM names",
+      "status": "passed",
+      "durationMs": 1647
+    },
+    {
+      "name": "Map GPS center distinctly labeled; brief excludes different GPS-center results",
+      "status": "passed",
+      "durationMs": 588
+    },
+    {
+      "name": "Map regional endpoint failure succeeds through global fallback fixture",
+      "status": "passed",
+      "durationMs": 513
+    },
+    {
+      "name": "Map HTTP failure never reuses another center",
+      "status": "passed",
+      "durationMs": 736
+    },
+    {
+      "name": "Map empty results honest message",
+      "status": "passed",
+      "durationMs": 537
+    },
+    {
+      "name": "Map malformed response gives recoverable error",
+      "status": "passed",
+      "durationMs": 456
+    },
+    {
+      "name": "Map overlapping Radar → GPS HTTP searches; latest center wins",
+      "status": "passed",
+      "durationMs": 1176
+    },
+    {
+      "name": "Map pending GPS → Radar race; old GPS cannot replace selected center",
+      "status": "passed",
+      "durationMs": 682
+    },
+    {
+      "name": "Map same-center cache works offline and HTTP failure; cache expiry enforced",
+      "status": "passed",
+      "durationMs": 1335
+    },
+    {
+      "name": "Brief selected-center provenance, facilities, checked-today count, copy and screenshot",
+      "status": "passed",
+      "durationMs": 2562
+    },
+    {
+      "name": "Radar location change invalidates map and brief excludes old center",
+      "status": "passed",
+      "durationMs": 1282
+    },
+    {
+      "name": "Neighbors add via button/Enter, trim/empty handling, check, reset, remove, focus and persistence",
+      "status": "passed",
+      "durationMs": 1542
+    },
+    {
+      "name": "Neighbor XSS strings render as text before and after reload",
+      "status": "passed",
+      "durationMs": 828
+    },
+    {
+      "name": "Neighbor cap 50 and old check date excluded from today brief",
+      "status": "passed",
+      "durationMs": 842
+    },
+    {
+      "name": "Mobile widths 320/360/390/414/768: no horizontal document overflow in populated Role D",
+      "status": "passed",
+      "durationMs": 2407
+    }
+  ],
+  "screenshots": [
+    {
+      "state": "D_status",
+      "path": "/home/ubuntu/work/frostline/docs/screenshots/D_status.png",
+      "fixture": true,
+      "note": "External weather, GPS and/or map tiles are synthetic test fixtures. Real app UI."
+    },
+    {
+      "state": "D_sos",
+      "path": "/home/ubuntu/work/frostline/docs/screenshots/D_sos.png",
+      "fixture": true,
+      "note": "Steady light only, flash/sound/vibration unchecked; hardware stubbed."
+    },
+    {
+      "state": "D_map",
+      "path": "/home/ubuntu/work/frostline/docs/screenshots/D_map.png",
+      "fixture": true,
+      "note": "External weather, GPS and/or map tiles are synthetic test fixtures. Real app UI."
+    },
+    {
+      "state": "D_brief",
+      "path": "/home/ubuntu/work/frostline/docs/screenshots/D_brief.png",
+      "fixture": true,
+      "note": "External weather, GPS and/or map tiles are synthetic test fixtures. Real app UI."
+    }
+  ],
+  "externalRequests": [
+    {
+      "test": "Six Respond cards and safety copy; no emergency call clicked",
+      "service": "Open-Meteo fixture",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=64.8378&longitude=-147.7164&current=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&hourly=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&forecast_days=3&timezone=auto"
+    },
+    {
+      "test": "Respond navigation isolates the active tab (integration)",
+      "service": "Open-Meteo fixture",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=64.8378&longitude=-147.7164&current=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&hourly=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&forecast_days=3&timezone=auto"
+    },
+    {
+      "test": "Emergency number changes, valid options, link and reload persistence",
+      "service": "Open-Meteo fixture",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=64.8378&longitude=-147.7164&current=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&hourly=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&forecast_days=3&timezone=auto"
+    },
+    {
+      "test": "Emergency number changes, valid options, link and reload persistence",
+      "service": "Open-Meteo fixture",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=64.8378&longitude=-147.7164&current=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&hourly=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&forecast_days=3&timezone=auto"
+    },
+    {
+      "test": "Malformed saved number and non-array neighbors fall back safely",
+      "service": "Open-Meteo fixture",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=64.8378&longitude=-147.7164&current=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&hourly=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&forecast_days=3&timezone=auto"
+    },
+    {
+      "test": "Invalid JSON local storage is contained",
+      "service": "Open-Meteo fixture",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=64.8378&longitude=-147.7164&current=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&hourly=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&forecast_days=3&timezone=auto"
+    },
+    {
+      "test": "Malformed neighbor entries sanitized; legacy/date labels and limits",
+      "service": "Open-Meteo fixture",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=64.8378&longitude=-147.7164&current=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&hourly=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&forecast_days=3&timezone=auto"
+    },
+    {
+      "test": "Status GPS and Radar weather provenance; editable draft screenshot",
+      "service": "Open-Meteo fixture",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=64.8378&longitude=-147.7164&current=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&hourly=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&forecast_days=3&timezone=auto"
+    },
+    {
+      "test": "Status GPS denied produces honest manual-location draft",
+      "service": "Open-Meteo fixture",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=64.8378&longitude=-147.7164&current=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&hourly=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&forecast_days=3&timezone=auto"
+    },
+    {
+      "test": "Status GPS timeout produces honest manual-location draft",
+      "service": "Open-Meteo fixture",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=64.8378&longitude=-147.7164&current=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&hourly=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&forecast_days=3&timezone=auto"
+    },
+    {
+      "test": "Status GPS unavailable produces honest manual-location draft",
+      "service": "Open-Meteo fixture",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=64.8378&longitude=-147.7164&current=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&hourly=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&forecast_days=3&timezone=auto"
+    },
+    {
+      "test": "Status GPS invalid produces honest manual-location draft",
+      "service": "Open-Meteo fixture",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=64.8378&longitude=-147.7164&current=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&hourly=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&forecast_days=3&timezone=auto"
+    },
+    {
+      "test": "Status GPS out-of-order OK → HELP; latest request wins and sharing hidden while pending",
+      "service": "Open-Meteo fixture",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=64.8378&longitude=-147.7164&current=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&hourly=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&forecast_days=3&timezone=auto"
+    },
+    {
+      "test": "Simulation explicitly labeled in status and brief through real Storm Lab",
+      "service": "Open-Meteo fixture",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=64.8378&longitude=-147.7164&current=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&hourly=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&forecast_days=3&timezone=auto"
+    },
+    {
+      "test": "Offline cached weather marked in status",
+      "service": "Open-Meteo fixture",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=64.8378&longitude=-147.7164&current=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&hourly=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&forecast_days=3&timezone=auto"
+    },
+    {
+      "test": "Editable WhatsApp encoding, native-share boundary, empty-draft controls",
+      "service": "Open-Meteo fixture",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=64.8378&longitude=-147.7164&current=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&hourly=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&forecast_days=3&timezone=auto"
+    },
+    {
+      "test": "Real Chromium clipboard success",
+      "service": "Open-Meteo fixture",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=64.8378&longitude=-147.7164&current=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&hourly=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&forecast_days=3&timezone=auto"
+    },
+    {
+      "test": "Clipboard rejection falls back to real execCommand copy and cleans temporary textarea",
+      "service": "Open-Meteo fixture",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=64.8378&longitude=-147.7164&current=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&hourly=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&forecast_days=3&timezone=auto"
+    },
+    {
+      "test": "Clipboard total failure gives manual-copy guidance",
+      "service": "Open-Meteo fixture",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=64.8378&longitude=-147.7164&current=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&hourly=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&forecast_days=3&timezone=auto"
+    },
+    {
+      "test": "Unavailable share falls back to clipboard; share cancel is not an error",
+      "service": "Open-Meteo fixture",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=64.8378&longitude=-147.7164&current=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&hourly=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&forecast_days=3&timezone=auto"
+    },
+    {
+      "test": "Unavailable share falls back to clipboard; share cancel is not an error",
+      "service": "Open-Meteo fixture",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=64.8378&longitude=-147.7164&current=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&hourly=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&forecast_days=3&timezone=auto"
+    },
+    {
+      "test": "SOS steady light, dialog focus, Tab trap, no duplicates, Escape and cleanup screenshot",
+      "service": "Open-Meteo fixture",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=64.8378&longitude=-147.7164&current=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&hourly=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&forecast_days=3&timezone=auto"
+    },
+    {
+      "test": "SOS stop button and late wake-lock resolution release cleanly",
+      "service": "Open-Meteo fixture",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=64.8378&longitude=-147.7164&current=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&hourly=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&forecast_days=3&timezone=auto"
+    },
+    {
+      "test": "SOS pagehide cleanup (browser event) and reduced-motion defaults",
+      "service": "Open-Meteo fixture",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=64.8378&longitude=-147.7164&current=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&hourly=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&forecast_days=3&timezone=auto"
+    },
+    {
+      "test": "Map Radar center and real Leaflet rendering, sorted list, invalid entries and escaped OSM names",
+      "service": "Open-Meteo fixture",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=64.8378&longitude=-147.7164&current=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&hourly=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&forecast_days=3&timezone=auto"
+    },
+    {
+      "test": "Map Radar center and real Leaflet rendering, sorted list, invalid entries and escaped OSM names",
+      "service": "Overpass fixture",
+      "lat": 64.8378,
+      "lon": -147.7164,
+      "call": 1,
+      "query": "[out:json][timeout:20];(nwr[\"amenity\"~\"^(hospital|fire_station|police|shelter)$\"](around:10000,64.8378,-147.7164);nwr[\"emergency\"=\"assembly_point\"](around:10000,64.8378,-147.7164););out center;"
+    },
+    {
+      "test": "Map GPS center distinctly labeled; brief excludes different GPS-center results",
+      "service": "Open-Meteo fixture",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=64.8378&longitude=-147.7164&current=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&hourly=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&forecast_days=3&timezone=auto"
+    },
+    {
+      "test": "Map GPS center distinctly labeled; brief excludes different GPS-center results",
+      "service": "Overpass fixture",
+      "lat": 45.4642,
+      "lon": 9.19,
+      "call": 1,
+      "query": "[out:json][timeout:20];(nwr[\"amenity\"~\"^(hospital|fire_station|police|shelter)$\"](around:10000,45.4642,9.19);nwr[\"emergency\"=\"assembly_point\"](around:10000,45.4642,9.19););out center;"
+    },
+    {
+      "test": "Map regional endpoint failure succeeds through global fallback fixture",
+      "service": "Open-Meteo fixture",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=64.8378&longitude=-147.7164&current=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&hourly=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&forecast_days=3&timezone=auto"
+    },
+    {
+      "test": "Map regional endpoint failure succeeds through global fallback fixture",
+      "service": "Overpass fixture",
+      "lat": 45.4642,
+      "lon": 9.19,
+      "call": 1,
+      "query": "[out:json][timeout:20];(nwr[\"amenity\"~\"^(hospital|fire_station|police|shelter)$\"](around:10000,45.4642,9.19);nwr[\"emergency\"=\"assembly_point\"](around:10000,45.4642,9.19););out center;"
+    },
+    {
+      "test": "Map regional endpoint failure succeeds through global fallback fixture",
+      "service": "Overpass fixture",
+      "lat": 45.4642,
+      "lon": 9.19,
+      "call": 2,
+      "query": "[out:json][timeout:20];(nwr[\"amenity\"~\"^(hospital|fire_station|police|shelter)$\"](around:10000,45.4642,9.19);nwr[\"emergency\"=\"assembly_point\"](around:10000,45.4642,9.19););out center;"
+    },
+    {
+      "test": "Map HTTP failure never reuses another center",
+      "service": "Open-Meteo fixture",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=64.8378&longitude=-147.7164&current=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&hourly=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&forecast_days=3&timezone=auto"
+    },
+    {
+      "test": "Map HTTP failure never reuses another center",
+      "service": "Overpass fixture",
+      "lat": 64.8378,
+      "lon": -147.7164,
+      "call": 1,
+      "query": "[out:json][timeout:20];(nwr[\"amenity\"~\"^(hospital|fire_station|police|shelter)$\"](around:10000,64.8378,-147.7164);nwr[\"emergency\"=\"assembly_point\"](around:10000,64.8378,-147.7164););out center;"
+    },
+    {
+      "test": "Map HTTP failure never reuses another center",
+      "service": "Overpass fixture",
+      "lat": 45.4642,
+      "lon": 9.19,
+      "call": 2,
+      "query": "[out:json][timeout:20];(nwr[\"amenity\"~\"^(hospital|fire_station|police|shelter)$\"](around:10000,45.4642,9.19);nwr[\"emergency\"=\"assembly_point\"](around:10000,45.4642,9.19););out center;"
+    },
+    {
+      "test": "Map HTTP failure never reuses another center",
+      "service": "Overpass fixture",
+      "lat": 45.4642,
+      "lon": 9.19,
+      "call": 3,
+      "query": "[out:json][timeout:20];(nwr[\"amenity\"~\"^(hospital|fire_station|police|shelter)$\"](around:10000,45.4642,9.19);nwr[\"emergency\"=\"assembly_point\"](around:10000,45.4642,9.19););out center;"
+    },
+    {
+      "test": "Map empty results honest message",
+      "service": "Open-Meteo fixture",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=64.8378&longitude=-147.7164&current=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&hourly=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&forecast_days=3&timezone=auto"
+    },
+    {
+      "test": "Map empty results honest message",
+      "service": "Overpass fixture",
+      "lat": 64.8378,
+      "lon": -147.7164,
+      "call": 1,
+      "query": "[out:json][timeout:20];(nwr[\"amenity\"~\"^(hospital|fire_station|police|shelter)$\"](around:10000,64.8378,-147.7164);nwr[\"emergency\"=\"assembly_point\"](around:10000,64.8378,-147.7164););out center;"
+    },
+    {
+      "test": "Map malformed response gives recoverable error",
+      "service": "Open-Meteo fixture",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=64.8378&longitude=-147.7164&current=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&hourly=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&forecast_days=3&timezone=auto"
+    },
+    {
+      "test": "Map malformed response gives recoverable error",
+      "service": "Overpass fixture",
+      "lat": 64.8378,
+      "lon": -147.7164,
+      "call": 1,
+      "query": "[out:json][timeout:20];(nwr[\"amenity\"~\"^(hospital|fire_station|police|shelter)$\"](around:10000,64.8378,-147.7164);nwr[\"emergency\"=\"assembly_point\"](around:10000,64.8378,-147.7164););out center;"
+    },
+    {
+      "test": "Map malformed response gives recoverable error",
+      "service": "Overpass fixture",
+      "lat": 64.8378,
+      "lon": -147.7164,
+      "call": 2,
+      "query": "[out:json][timeout:20];(nwr[\"amenity\"~\"^(hospital|fire_station|police|shelter)$\"](around:10000,64.8378,-147.7164);nwr[\"emergency\"=\"assembly_point\"](around:10000,64.8378,-147.7164););out center;"
+    },
+    {
+      "test": "Map overlapping Radar → GPS HTTP searches; latest center wins",
+      "service": "Open-Meteo fixture",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=64.8378&longitude=-147.7164&current=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&hourly=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&forecast_days=3&timezone=auto"
+    },
+    {
+      "test": "Map overlapping Radar → GPS HTTP searches; latest center wins",
+      "service": "Overpass fixture",
+      "lat": 64.8378,
+      "lon": -147.7164,
+      "call": 1,
+      "query": "[out:json][timeout:20];(nwr[\"amenity\"~\"^(hospital|fire_station|police|shelter)$\"](around:10000,64.8378,-147.7164);nwr[\"emergency\"=\"assembly_point\"](around:10000,64.8378,-147.7164););out center;"
+    },
+    {
+      "test": "Map overlapping Radar → GPS HTTP searches; latest center wins",
+      "service": "Overpass fixture",
+      "lat": 45.4642,
+      "lon": 9.19,
+      "call": 2,
+      "query": "[out:json][timeout:20];(nwr[\"amenity\"~\"^(hospital|fire_station|police|shelter)$\"](around:10000,45.4642,9.19);nwr[\"emergency\"=\"assembly_point\"](around:10000,45.4642,9.19););out center;"
+    },
+    {
+      "test": "Map pending GPS → Radar race; old GPS cannot replace selected center",
+      "service": "Open-Meteo fixture",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=64.8378&longitude=-147.7164&current=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&hourly=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&forecast_days=3&timezone=auto"
+    },
+    {
+      "test": "Map pending GPS → Radar race; old GPS cannot replace selected center",
+      "service": "Overpass fixture",
+      "lat": 64.8378,
+      "lon": -147.7164,
+      "call": 1,
+      "query": "[out:json][timeout:20];(nwr[\"amenity\"~\"^(hospital|fire_station|police|shelter)$\"](around:10000,64.8378,-147.7164);nwr[\"emergency\"=\"assembly_point\"](around:10000,64.8378,-147.7164););out center;"
+    },
+    {
+      "test": "Map same-center cache works offline and HTTP failure; cache expiry enforced",
+      "service": "Open-Meteo fixture",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=64.8378&longitude=-147.7164&current=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&hourly=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&forecast_days=3&timezone=auto"
+    },
+    {
+      "test": "Map same-center cache works offline and HTTP failure; cache expiry enforced",
+      "service": "Overpass fixture",
+      "lat": 64.8378,
+      "lon": -147.7164,
+      "call": 1,
+      "query": "[out:json][timeout:20];(nwr[\"amenity\"~\"^(hospital|fire_station|police|shelter)$\"](around:10000,64.8378,-147.7164);nwr[\"emergency\"=\"assembly_point\"](around:10000,64.8378,-147.7164););out center;"
+    },
+    {
+      "test": "Map same-center cache works offline and HTTP failure; cache expiry enforced",
+      "service": "Overpass fixture",
+      "lat": 64.8378,
+      "lon": -147.7164,
+      "call": 2,
+      "query": "[out:json][timeout:20];(nwr[\"amenity\"~\"^(hospital|fire_station|police|shelter)$\"](around:10000,64.8378,-147.7164);nwr[\"emergency\"=\"assembly_point\"](around:10000,64.8378,-147.7164););out center;"
+    },
+    {
+      "test": "Map same-center cache works offline and HTTP failure; cache expiry enforced",
+      "service": "Overpass fixture",
+      "lat": 64.8378,
+      "lon": -147.7164,
+      "call": 3,
+      "query": "[out:json][timeout:20];(nwr[\"amenity\"~\"^(hospital|fire_station|police|shelter)$\"](around:10000,64.8378,-147.7164);nwr[\"emergency\"=\"assembly_point\"](around:10000,64.8378,-147.7164););out center;"
+    },
+    {
+      "test": "Map same-center cache works offline and HTTP failure; cache expiry enforced",
+      "service": "Open-Meteo fixture",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=64.8378&longitude=-147.7164&current=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&hourly=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&forecast_days=3&timezone=auto"
+    },
+    {
+      "test": "Brief selected-center provenance, facilities, checked-today count, copy and screenshot",
+      "service": "Open-Meteo fixture",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=64.8378&longitude=-147.7164&current=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&hourly=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&forecast_days=3&timezone=auto"
+    },
+    {
+      "test": "Brief selected-center provenance, facilities, checked-today count, copy and screenshot",
+      "service": "Overpass fixture",
+      "lat": 64.8378,
+      "lon": -147.7164,
+      "call": 1,
+      "query": "[out:json][timeout:20];(nwr[\"amenity\"~\"^(hospital|fire_station|police|shelter)$\"](around:10000,64.8378,-147.7164);nwr[\"emergency\"=\"assembly_point\"](around:10000,64.8378,-147.7164););out center;"
+    },
+    {
+      "test": "Radar location change invalidates map and brief excludes old center",
+      "service": "Open-Meteo fixture",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=64.8378&longitude=-147.7164&current=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&hourly=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&forecast_days=3&timezone=auto"
+    },
+    {
+      "test": "Radar location change invalidates map and brief excludes old center",
+      "service": "Overpass fixture",
+      "lat": 64.8378,
+      "lon": -147.7164,
+      "call": 1,
+      "query": "[out:json][timeout:20];(nwr[\"amenity\"~\"^(hospital|fire_station|police|shelter)$\"](around:10000,64.8378,-147.7164);nwr[\"emergency\"=\"assembly_point\"](around:10000,64.8378,-147.7164););out center;"
+    },
+    {
+      "test": "Radar location change invalidates map and brief excludes old center",
+      "service": "Open-Meteo fixture",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=45.4642&longitude=9.19&current=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&hourly=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&forecast_days=3&timezone=auto"
+    },
+    {
+      "test": "Neighbors add via button/Enter, trim/empty handling, check, reset, remove, focus and persistence",
+      "service": "Open-Meteo fixture",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=64.8378&longitude=-147.7164&current=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&hourly=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&forecast_days=3&timezone=auto"
+    },
+    {
+      "test": "Neighbors add via button/Enter, trim/empty handling, check, reset, remove, focus and persistence",
+      "service": "Open-Meteo fixture",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=64.8378&longitude=-147.7164&current=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&hourly=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&forecast_days=3&timezone=auto"
+    },
+    {
+      "test": "Neighbors add via button/Enter, trim/empty handling, check, reset, remove, focus and persistence",
+      "service": "Open-Meteo fixture",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=64.8378&longitude=-147.7164&current=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&hourly=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&forecast_days=3&timezone=auto"
+    },
+    {
+      "test": "Neighbor XSS strings render as text before and after reload",
+      "service": "Open-Meteo fixture",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=64.8378&longitude=-147.7164&current=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&hourly=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&forecast_days=3&timezone=auto"
+    },
+    {
+      "test": "Neighbor XSS strings render as text before and after reload",
+      "service": "Open-Meteo fixture",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=64.8378&longitude=-147.7164&current=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&hourly=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&forecast_days=3&timezone=auto"
+    },
+    {
+      "test": "Neighbor cap 50 and old check date excluded from today brief",
+      "service": "Open-Meteo fixture",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=64.8378&longitude=-147.7164&current=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&hourly=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&forecast_days=3&timezone=auto"
+    },
+    {
+      "test": "Mobile widths 320/360/390/414/768: no horizontal document overflow in populated Role D",
+      "service": "Open-Meteo fixture",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=64.8378&longitude=-147.7164&current=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&hourly=temperature_2m,wind_speed_10m,wind_gusts_10m,weather_code,snowfall,visibility&forecast_days=3&timezone=auto"
+    },
+    {
+      "test": "Mobile widths 320/360/390/414/768: no horizontal document overflow in populated Role D",
+      "service": "Overpass fixture",
+      "lat": 64.8378,
+      "lon": -147.7164,
+      "call": 1,
+      "query": "[out:json][timeout:20];(nwr[\"amenity\"~\"^(hospital|fire_station|police|shelter)$\"](around:10000,64.8378,-147.7164);nwr[\"emergency\"=\"assembly_point\"](around:10000,64.8378,-147.7164););out center;"
+    }
+  ],
+  "pageErrors": [],
+  "consoleErrors": [
+    {
+      "test": "Map regional endpoint failure succeeds through global fallback fixture",
+      "message": "Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+    },
+    {
+      "test": "Map HTTP failure never reuses another center",
+      "message": "Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+    },
+    {
+      "test": "Map HTTP failure never reuses another center",
+      "message": "Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+    },
+    {
+      "test": "Map same-center cache works offline and HTTP failure; cache expiry enforced",
+      "message": "Failed to load resource: the server responded with a status of 500 (Internal Server Error)"
+    },
+    {
+      "test": "Map same-center cache works offline and HTTP failure; cache expiry enforced",
+      "message": "Failed to load resource: the server responded with a status of 500 (Internal Server Error)"
+    }
+  ],
+  "requestFailures": [
+    {
+      "test": "Map overlapping Radar → GPS HTTP searches; latest center wins",
+      "url": "https://ovp.dresel.systems/api-na/interpreter",
+      "error": "net::ERR_ABORTED"
+    }
+  ],
+  "unverified": [
+    "Real-phone GPS acquisition/accuracy/permission prompts",
+    "Audible Morse timing and sound volume",
+    "Physical vibration and hardware wake lock",
+    "iOS/Safari and other real phone browsers",
+    "Live weather/Overpass availability and actual facility suitability",
+    "Real emergency call, WhatsApp delivery, and OS share-sheet integration",
+    "Offline service-worker installation/caching (service workers blocked)"
+  ],
+  "browserVersion": "161.0.8219.4",
+  "tabVisibility": [
+    {
+      "id": "tab-radar",
+      "classes": "tab",
+      "display": "none",
+      "height": 0
+    },
+    {
+      "id": "tab-survive",
+      "classes": "tab sv",
+      "display": "none",
+      "height": 0
+    },
+    {
+      "id": "tab-respond",
+      "classes": "tab active",
+      "display": "block",
+      "height": 1538
+    }
+  ],
+  "mobileMetrics": [
+    {
+      "width": 320,
+      "viewport": 320,
+      "html": 320,
+      "body": 320,
+      "offenders": [
+        {
+          "tag": "IMG",
+          "id": "",
+          "class": "leaflet-tile leaflet-tile-loaded",
+          "right": 335
+        },
+        {
+          "tag": "IMG",
+          "id": "",
+          "class": "leaflet-tile leaflet-tile-loaded",
+          "right": 335
+        },
+        {
+          "tag": "IMG",
+          "id": "",
+          "class": "leaflet-tile leaflet-tile-loaded",
+          "right": 79
+        },
+        {
+          "tag": "IMG",
+          "id": "",
+          "class": "leaflet-tile leaflet-tile-loaded",
+          "right": 591
+        },
+        {
+          "tag": "IMG",
+          "id": "",
+          "class": "leaflet-tile leaflet-tile-loaded",
+          "right": 79
+        },
+        {
+          "tag": "IMG",
+          "id": "",
+          "class": "leaflet-tile leaflet-tile-loaded",
+          "right": 591
+        },
+        {
+          "tag": "IMG",
+          "id": "",
+          "class": "leaflet-tile leaflet-tile-loaded",
+          "right": -177
+        },
+        {
+          "tag": "IMG",
+          "id": "",
+          "class": "leaflet-tile leaflet-tile-loaded",
+          "right": 847
+        }
+      ]
+    },
+    {
+      "width": 360,
+      "viewport": 360,
+      "html": 360,
+      "body": 360,
+      "offenders": [
+        {
+          "tag": "IMG",
+          "id": "",
+          "class": "leaflet-tile leaflet-tile-loaded",
+          "right": 99
+        },
+        {
+          "tag": "IMG",
+          "id": "",
+          "class": "leaflet-tile leaflet-tile-loaded",
+          "right": 611
+        },
+        {
+          "tag": "IMG",
+          "id": "",
+          "class": "leaflet-tile leaflet-tile-loaded",
+          "right": 99
+        },
+        {
+          "tag": "IMG",
+          "id": "",
+          "class": "leaflet-tile leaflet-tile-loaded",
+          "right": 611
+        },
+        {
+          "tag": "IMG",
+          "id": "",
+          "class": "leaflet-tile leaflet-tile-loaded",
+          "right": -157
+        },
+        {
+          "tag": "IMG",
+          "id": "",
+          "class": "leaflet-tile leaflet-tile-loaded",
+          "right": 867
+        },
+        {
+          "tag": "IMG",
+          "id": "",
+          "class": "leaflet-tile leaflet-tile-loaded",
+          "right": -157
+        },
+        {
+          "tag": "IMG",
+          "id": "",
+          "class": "leaflet-tile leaflet-tile-loaded",
+          "right": 867
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "viewport": 390,
+      "html": 390,
+      "body": 390,
+      "offenders": [
+        {
+          "tag": "IMG",
+          "id": "",
+          "class": "leaflet-tile leaflet-tile-loaded",
+          "right": 114
+        },
+        {
+          "tag": "IMG",
+          "id": "",
+          "class": "leaflet-tile leaflet-tile-loaded",
+          "right": 626
+        },
+        {
+          "tag": "IMG",
+          "id": "",
+          "class": "leaflet-tile leaflet-tile-loaded",
+          "right": 114
+        },
+        {
+          "tag": "IMG",
+          "id": "",
+          "class": "leaflet-tile leaflet-tile-loaded",
+          "right": 626
+        },
+        {
+          "tag": "IMG",
+          "id": "",
+          "class": "leaflet-tile leaflet-tile-loaded",
+          "right": -142
+        },
+        {
+          "tag": "IMG",
+          "id": "",
+          "class": "leaflet-tile leaflet-tile-loaded",
+          "right": 882
+        },
+        {
+          "tag": "IMG",
+          "id": "",
+          "class": "leaflet-tile leaflet-tile-loaded",
+          "right": -142
+        },
+        {
+          "tag": "IMG",
+          "id": "",
+          "class": "leaflet-tile leaflet-tile-loaded",
+          "right": 882
+        }
+      ]
+    },
+    {
+      "width": 414,
+      "viewport": 414,
+      "html": 414,
+      "body": 414,
+      "offenders": [
+        {
+          "tag": "IMG",
+          "id": "",
+          "class": "leaflet-tile leaflet-tile-loaded",
+          "right": 126
+        },
+        {
+          "tag": "IMG",
+          "id": "",
+          "class": "leaflet-tile leaflet-tile-loaded",
+          "right": 638
+        },
+        {
+          "tag": "IMG",
+          "id": "",
+          "class": "leaflet-tile leaflet-tile-loaded",
+          "right": 126
+        },
+        {
+          "tag": "IMG",
+          "id": "",
+          "class": "leaflet-tile leaflet-tile-loaded",
+          "right": 638
+        },
+        {
+          "tag": "IMG",
+          "id": "",
+          "class": "leaflet-tile leaflet-tile-loaded",
+          "right": -130
+        },
+        {
+          "tag": "IMG",
+          "id": "",
+          "class": "leaflet-tile leaflet-tile-loaded",
+          "right": 894
+        },
+        {
+          "tag": "IMG",
+          "id": "",
+          "class": "leaflet-tile leaflet-tile-loaded",
+          "right": -130
+        },
+        {
+          "tag": "IMG",
+          "id": "",
+          "class": "leaflet-tile leaflet-tile-loaded",
+          "right": 894
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "viewport": 768,
+      "html": 768,
+      "body": 768,
+      "offenders": [
+        {
+          "tag": "IMG",
+          "id": "",
+          "class": "leaflet-tile leaflet-tile-loaded",
+          "right": 815
+        },
+        {
+          "tag": "IMG",
+          "id": "",
+          "class": "leaflet-tile leaflet-tile-loaded",
+          "right": 815
+        },
+        {
+          "tag": "IMG",
+          "id": "",
+          "class": "leaflet-tile leaflet-tile-loaded",
+          "right": 47
+        },
+        {
+          "tag": "IMG",
+          "id": "",
+          "class": "leaflet-tile leaflet-tile-loaded",
+          "right": 1071
+        },
+        {
+          "tag": "IMG",
+          "id": "",
+          "class": "leaflet-tile leaflet-tile-loaded",
+          "right": 47
+        },
+        {
+          "tag": "IMG",
+          "id": "",
+          "class": "leaflet-tile leaflet-tile-loaded",
+          "right": 1071
+        }
+      ]
+    }
+  ],
+  "finishedAt": "2026-12-20T11:23:31.018Z",
+  "summary": {
+    "total": 37,
+    "passed": 37,
+    "failed": 0
+  }
+}

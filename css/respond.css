@@ -1,17 +1,35 @@
-/* FROSTLINE - Respond styles (owner: D) */
-.rs-sos{position:fixed; inset:0; z-index:50; background:#000; display:flex; align-items:center; justify-content:center; cursor:pointer; transition:background 0s}
+/* FROSTLINE - Respond styles (owner: D). All rules are scoped. */
+/* Integration guard: C's .sv display:flex must not expose an inactive tab.
+   The active Survive view is unchanged; no A/B/C source files are edited. */
+#tab-survive.tab:not(.active){display:none}
+.rs-sos{position:fixed;inset:0;z-index:1000;background:#000;display:flex;align-items:center;justify-content:center;cursor:pointer}
 .rs-sos.on{background:#fff}
-.rs-sos-msg{display:flex; flex-direction:column; align-items:center; gap:8px; color:#fff; mix-blend-mode:difference; text-align:center}
-.rs-sos-msg b{font-size:84px; letter-spacing:.2em}
+.rs-sos-msg{display:flex;flex-direction:column;align-items:center;gap:10px;color:#fff;mix-blend-mode:difference;text-align:center;padding:24px}
+.rs-sos-msg b{font-size:84px;letter-spacing:.16em}
 .rs-sos-msg span{font-size:16px}
-.rs-map{height:300px; border-radius:14px; margin:12px 0; overflow:hidden; border:1px solid var(--line)}
-.rs-map[hidden]{display:none}
-.rs-help{display:flex; align-items:center; gap:12px; padding:10px 0; border-top:1px solid var(--line)}
-.rs-help>div{flex:1}
-.rs-help .btn{padding:8px 14px; text-decoration:none}
-.rs-dot{width:14px; height:14px; border-radius:50%; flex:none}
-.rs-nb input{width:20px; height:20px}
-a.btn{text-decoration:none; display:inline-block}
-#rsMsg,#rsBriefTxt{margin-top:10px}
-#rsBriefTxt{min-height:210px; font-family:ui-monospace,Menlo,Consolas,monospace; font-size:13px}
-[hidden]{display:none!important}
+.rs-sos-msg .btn{background:#fff;color:#000;border:2px solid #fff;min-height:48px;font-size:18px;mix-blend-mode:normal}
+.rs-sos-msg .btn:focus-visible{outline:4px solid #fff;outline-offset:5px}
+#tab-respond .rs-map{height:300px;border-radius:14px;margin:12px 0;overflow:hidden;border:1px solid var(--line)}
+#tab-respond [hidden]{display:none!important}
+#tab-respond .rs-help{display:flex;align-items:center;gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+#tab-respond .rs-help>div{flex:1;min-width:0;overflow-wrap:anywhere}
+#tab-respond .rs-help .btn{padding:10px 14px;flex:none}
+#tab-respond .rs-dot{width:14px;height:14px;border-radius:50%;flex:none}
+#tab-respond a.btn{text-decoration:none;display:inline-block}
+#tab-respond .rs-nb{display:flex;align-items:center;gap:10px;border-top:1px solid var(--line);padding:12px 0}
+#tab-respond .rs-nb label{display:flex;align-items:center;gap:12px;flex:1;min-width:0}
+#tab-respond .rs-nb label span{overflow-wrap:anywhere}
+#tab-respond .rs-nb label .muted{display:block;margin-top:4px;font-size:12px}
+#tab-respond input[type=checkbox]{width:20px;height:20px;flex:none;accent-color:var(--accent,#5cd6ff)}
+#tab-respond .rs-label{display:block;font-size:13px;margin:12px 0 6px;color:var(--muted,#a8bacb)}
+#tab-respond .rs-options{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0 16px}
+#tab-respond .rs-options label{display:flex;align-items:center;gap:8px;min-height:36px}
+#tab-respond .rs-warning{border-left:3px solid #fb923c;padding:10px 12px;background:rgba(251,146,60,.08);font-size:14px;line-height:1.5}
+#tab-respond .rs-notice:empty{display:none}
+#tab-respond .rs-notice{padding:12px;border:1px solid var(--line);border-radius:12px;margin-bottom:12px}
+#tab-respond #rsMsg,#tab-respond #rsBriefTxt{margin-top:0;line-height:1.5;min-height:210px}
+#tab-respond #rsBriefTxt{min-height:320px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px}
+#tab-respond #rsNbName{flex:1;min-width:140px}
+#tab-respond .btn{min-height:44px}
+#tab-respond :is(button,a,input,select,textarea):focus-visible{outline:3px solid #5cd6ff;outline-offset:3px}
+@media(max-width:420px){#tab-respond .row{gap:8px}#tab-respond .rs-help{gap:8px}#tab-respond .rs-help .btn{padding:10px}#tab-respond .rs-nb .btn{padding:8px}.rs-sos-msg b{font-size:64px}}

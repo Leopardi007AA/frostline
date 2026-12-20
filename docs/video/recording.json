@@ -1,0 +1,70 @@
+{
+  "durationTarget": 60,
+  "leadSeconds": 16.352,
+  "events": [
+    {
+      "seconds": 1.014,
+      "label": "Emergency number selector (never click Call)"
+    },
+    {
+      "seconds": 7.815,
+      "label": "SOS warning and controls"
+    },
+    {
+      "seconds": 13.452,
+      "label": "Steady-light SOS, no flashing"
+    },
+    {
+      "seconds": 14.809,
+      "label": "Stop SOS immediately"
+    },
+    {
+      "seconds": 18.77,
+      "label": "Generate status using emulated demonstration GPS"
+    },
+    {
+      "seconds": 22.371,
+      "label": "Status: separately labeled Radar weather"
+    },
+    {
+      "seconds": 28.135,
+      "label": "Copy status without sending"
+    },
+    {
+      "seconds": 32.642,
+      "label": "Live mapped places and distances"
+    },
+    {
+      "seconds": 37.109,
+      "label": "Mapped availability caveat and list"
+    },
+    {
+      "seconds": 42.253,
+      "label": "Fictional neighbor: dated local check"
+    },
+    {
+      "seconds": 45.257,
+      "label": "Generate report for selected Radar location"
+    },
+    {
+      "seconds": 50.031,
+      "label": "Report includes only matching mapped results"
+    },
+    {
+      "seconds": 52.608,
+      "label": "Educational tool, not emergency dispatch"
+    },
+    {
+      "seconds": 57.008,
+      "label": "Final report hold"
+    }
+  ],
+  "errors": [],
+  "gps": "Browser-emulated public Milan center, not hardware GPS",
+  "weather": "Real Open-Meteo HTTP in browser",
+  "places": "Real regional Overpass HTTP in browser",
+  "speech": "AI Charon demonstration voice, not D personal voice",
+  "sos": "Steady light; 1.7-second shot; no audio/vibration recorded",
+  "firstPlacesText": "Milano (Italy) · searched 12/20/2026, 11:23:16 AM · 10 km radius; straight-line distances.\n\nAssembly point\nAssembly point · 0.3 km\nGo\nQuestura - Ufficio Passaporti\nPolice · 0.4 km\nGo\nPolizia Locale Comando Centrale\nPolice · 0.4 km\nGo\nPolizia di Stato - Commissariato Centro\nPolice · 0.4 km\nGo\nCarabinieri - Comando Compagnia Milano Duomo\nPolice · 0.4 km\nGo\nAssembly point\nAssembly point · 0.5 km\nGo\nMapped weather shelter\nMapped weather shelter · 0.6 km\nGo\nPronto Soccorso\nHospital · 0.7 km\nGo\nComando Regionale Vigili del Fuoco\nFire station · 0.8 km\nGo\nAssembly point\nAssembly point · 0.9 km\nGo\nMapped weather shelter\nMapped weather shelter · 0.9 km\nGo\nQuestura di Milano\nPolice · 1.0 km\nGo",
+  "rawVideo": "/home/ubuntu/work/frostline/docs/video/raw/page@2b84988569605db770eb5bfac165fd3e.webm"
+}
