@@ -11,13 +11,13 @@
     { name: 'Rome (Italy)', lat: 41.9028, lon: 12.4964 }
   ];
 
-  // ---- Advice texts. B: rewrite these in your own words (keep the quotes and commas). ----
+  // ---- Advice texts. B: rewritten in our own words (keep the quotes and commas). ----
   const ADVICE = {
-    CALM: 'Normal winter caution. Dress in layers and keep your phone charged.',
-    WATCH: 'Conditions are getting tougher. Charge your phone and tell someone your route.',
-    WARNING: 'Avoid unnecessary travel and keep an emergency kit in your car.',
-    SEVERE: 'Stay indoors if you can. Travel only if essential and check on your neighbors.',
-    EXTREME: 'Life-threatening conditions. Shelter in place and call emergency services if you are in danger.'
+    CALM: 'All clear. Layer up anyway and keep your phone charged.',
+    WATCH: 'Things are getting rough. Charge your phone, fuel up and tell someone where you are going.',
+    WARNING: 'Stay home if you can. If you must drive, put the winter kit in the car first.',
+    SEVERE: 'Stay inside. Drive only if life depends on it, and check on elderly neighbors.',
+    EXTREME: 'Deadly cold. Do not go out. Get shelter now and call emergency services if anyone is in danger.'
   };
 
   const root = document.getElementById('tab-radar');
