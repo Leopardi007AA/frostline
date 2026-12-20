@@ -73,8 +73,15 @@
       const r = await fetch(url);
       if (!r.ok) throw new Error('HTTP ' + r.status);
       const data = normalize(await r.json());
+      const prev = F.load('wx', null);
       F.save('wx', { key: key, data: data, at: Date.now() });
-      apply(data, place, lat, lon, 'Live data from Open-Meteo');
+      // B: the service worker can replay the last weather response when offline, so check the real connection state.
+      if (!navigator.onLine) {
+        const at = prev && prev.key === key ? prev.at : Date.now();
+        apply(data, place, lat, lon, 'OFFLINE - last update ' + new Date(at).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }));
+      } else {
+        apply(data, place, lat, lon, 'Live data from Open-Meteo');
+      }
     } catch (e) {
       const cached = F.load('wx', null);
       if (cached && cached.key === key) {
