@@ -2,11 +2,7 @@
 [RUN] Six Respond cards and safety copy; no emergency call clicked
 [PASS] Six Respond cards and safety copy; no emergency call clicked
 [RUN] Respond navigation isolates the active tab (integration)
-[FAIL] Respond navigation isolates the active tab (integration)
-Inactive Survive tab is visible above Respond: [{"id":"tab-radar","classes":"tab","display":"none","height":0},{"id":"tab-survive","classes":"tab sv","display":"flex","height":722},{"id":"tab-respond","classes":"tab active","display":"block","height":1538}]
-
-true !== false
-
+[PASS] Respond navigation isolates the active tab (integration)
 [RUN] Emergency number changes, valid options, link and reload persistence
 [PASS] Emergency number changes, valid options, link and reload persistence
 [RUN] Malformed saved number and non-array neighbors fall back safely
@@ -77,5 +73,5 @@ true !== false
 [PASS] Neighbor cap 50 and old check date excluded from today brief
 [RUN] Mobile widths 320/360/390/414/768: no horizontal document overflow in populated Role D
 [PASS] Mobile widths 320/360/390/414/768: no horizontal document overflow in populated Role D
-[summary] {"total":37,"passed":36,"failed":1}
-[evidence] /home/ubuntu/work/frostline/docs/tests/results.json
+[summary] {"total":37,"passed":37,"failed":0}
+[evidence] /home/ubuntu/work/qa/pages/tests/results.json

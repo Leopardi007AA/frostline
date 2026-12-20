@@ -1,0 +1,45 @@
+{
+  "commit": "bedaa22b6d4d6468fee5dd1287664f706438b4a2",
+  "pages": {
+    "url": "https://api.github.com/repos/Leopardi007AA/frostline/pages/builds/1485053135",
+    "status": "built",
+    "error": {
+      "message": null
+    },
+    "pusher": {
+      "login": "sekouahmednimaga-arch",
+      "id": 371385992,
+      "node_id": "U_kgDOFiLmiA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/371385992?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/sekouahmednimaga-arch",
+      "html_url": "https://github.com/sekouahmednimaga-arch",
+      "followers_url": "https://api.github.com/users/sekouahmednimaga-arch/followers",
+      "following_url": "https://api.github.com/users/sekouahmednimaga-arch/following{/other_user}",
+      "gists_url": "https://api.github.com/users/sekouahmednimaga-arch/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/sekouahmednimaga-arch/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/sekouahmednimaga-arch/subscriptions",
+      "organizations_url": "https://api.github.com/users/sekouahmednimaga-arch/orgs",
+      "repos_url": "https://api.github.com/users/sekouahmednimaga-arch/repos",
+      "events_url": "https://api.github.com/users/sekouahmednimaga-arch/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/sekouahmednimaga-arch/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "commit": "bedaa22b6d4d6468fee5dd1287664f706438b4a2",
+    "duration": 44592,
+    "created_at": "2026-12-20T11:26:10Z",
+    "updated_at": "2026-12-20T11:26:54Z"
+  },
+  "sources": {
+    "js/respond.js": {
+      "matches": true,
+      "sha256": "348caaf92e992022ff6f158b7d6f7dd4ef348a1b046370704620a72ee3c22a9b"
+    },
+    "css/respond.css": {
+      "matches": true,
+      "sha256": "3ca7271ef652910a2fb24a2cae136487f06d2f9caab7afc5be2a48fa5a721e07"
+    }
+  }
+}

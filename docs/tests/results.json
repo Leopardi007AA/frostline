@@ -1,7 +1,7 @@
 {
   "role": "D only",
-  "startedAt": "2026-12-20T11:23:00.018Z",
-  "baseUrl": "http://127.0.0.1:3000",
+  "startedAt": "2026-12-20T11:26:57.132Z",
+  "baseUrl": "https://leopardi007aa.github.io/frostline/",
   "methodology": "Real loaded HTML/CSS/JS; blocked service workers; fixture external Open-Meteo/Overpass/OSM tiles; externally mocked GPS and hardware/share APIs. No app source modifications.",
   "fixtureCoordinates": {
     "radar": [
@@ -14,218 +14,218 @@
     ]
   },
   "sourceHashes": {
-    "http://127.0.0.1:3000/css/respond.css": "3ca7271ef652910a2fb24a2cae136487f06d2f9caab7afc5be2a48fa5a721e07",
-    "http://127.0.0.1:3000/js/respond.js": "348caaf92e992022ff6f158b7d6f7dd4ef348a1b046370704620a72ee3c22a9b"
+    "https://leopardi007aa.github.io/frostline//css/respond.css": "3ca7271ef652910a2fb24a2cae136487f06d2f9caab7afc5be2a48fa5a721e07",
+    "https://leopardi007aa.github.io/frostline//js/respond.js": "348caaf92e992022ff6f158b7d6f7dd4ef348a1b046370704620a72ee3c22a9b"
   },
   "tests": [
     {
       "name": "Six Respond cards and safety copy; no emergency call clicked",
       "status": "passed",
-      "durationMs": 463
+      "durationMs": 468
     },
     {
       "name": "Respond navigation isolates the active tab (integration)",
       "status": "passed",
-      "durationMs": 407
+      "durationMs": 359
     },
     {
       "name": "Emergency number changes, valid options, link and reload persistence",
       "status": "passed",
-      "durationMs": 510
+      "durationMs": 400
     },
     {
       "name": "Malformed saved number and non-array neighbors fall back safely",
       "status": "passed",
-      "durationMs": 264
+      "durationMs": 220
     },
     {
       "name": "Invalid JSON local storage is contained",
       "status": "passed",
-      "durationMs": 259
+      "durationMs": 214
     },
     {
       "name": "Malformed neighbor entries sanitized; legacy/date labels and limits",
       "status": "passed",
-      "durationMs": 306
+      "durationMs": 247
     },
     {
       "name": "Status GPS and Radar weather provenance; editable draft screenshot",
       "status": "passed",
-      "durationMs": 1543
+      "durationMs": 1373
     },
     {
       "name": "Status GPS denied produces honest manual-location draft",
       "status": "passed",
-      "durationMs": 471
+      "durationMs": 399
     },
     {
       "name": "Status GPS timeout produces honest manual-location draft",
       "status": "passed",
-      "durationMs": 444
+      "durationMs": 403
     },
     {
       "name": "Status GPS unavailable produces honest manual-location draft",
       "status": "passed",
-      "durationMs": 455
+      "durationMs": 407
     },
     {
       "name": "Status GPS invalid produces honest manual-location draft",
       "status": "passed",
-      "durationMs": 432
+      "durationMs": 410
     },
     {
       "name": "Status GPS out-of-order OK → HELP; latest request wins and sharing hidden while pending",
       "status": "passed",
-      "durationMs": 604
+      "durationMs": 553
     },
     {
       "name": "Simulation explicitly labeled in status and brief through real Storm Lab",
       "status": "passed",
-      "durationMs": 1128
+      "durationMs": 1040
     },
     {
       "name": "Offline cached weather marked in status",
       "status": "passed",
-      "durationMs": 453
+      "durationMs": 419
     },
     {
       "name": "Editable WhatsApp encoding, native-share boundary, empty-draft controls",
       "status": "passed",
-      "durationMs": 391
+      "durationMs": 365
     },
     {
       "name": "Real Chromium clipboard success",
       "status": "passed",
-      "durationMs": 441
+      "durationMs": 433
     },
     {
       "name": "Clipboard rejection falls back to real execCommand copy and cleans temporary textarea",
       "status": "passed",
-      "durationMs": 389
+      "durationMs": 363
     },
     {
       "name": "Clipboard total failure gives manual-copy guidance",
       "status": "passed",
-      "durationMs": 386
+      "durationMs": 355
     },
     {
       "name": "Unavailable share falls back to clipboard; share cancel is not an error",
       "status": "passed",
-      "durationMs": 774
+      "durationMs": 711
     },
     {
       "name": "SOS steady light, dialog focus, Tab trap, no duplicates, Escape and cleanup screenshot",
       "status": "passed",
-      "durationMs": 1859
+      "durationMs": 1773
     },
     {
       "name": "SOS stop button and late wake-lock resolution release cleanly",
       "status": "passed",
-      "durationMs": 1006
+      "durationMs": 876
     },
     {
       "name": "SOS pagehide cleanup (browser event) and reduced-motion defaults",
       "status": "passed",
-      "durationMs": 649
+      "durationMs": 619
     },
     {
       "name": "Map Radar center and real Leaflet rendering, sorted list, invalid entries and escaped OSM names",
       "status": "passed",
-      "durationMs": 1647
+      "durationMs": 1886
     },
     {
       "name": "Map GPS center distinctly labeled; brief excludes different GPS-center results",
       "status": "passed",
-      "durationMs": 588
+      "durationMs": 1285
     },
     {
       "name": "Map regional endpoint failure succeeds through global fallback fixture",
       "status": "passed",
-      "durationMs": 513
+      "durationMs": 474
     },
     {
       "name": "Map HTTP failure never reuses another center",
       "status": "passed",
-      "durationMs": 736
+      "durationMs": 636
     },
     {
       "name": "Map empty results honest message",
       "status": "passed",
-      "durationMs": 537
+      "durationMs": 440
     },
     {
       "name": "Map malformed response gives recoverable error",
       "status": "passed",
-      "durationMs": 456
+      "durationMs": 405
     },
     {
       "name": "Map overlapping Radar → GPS HTTP searches; latest center wins",
       "status": "passed",
-      "durationMs": 1176
+      "durationMs": 1175
     },
     {
       "name": "Map pending GPS → Radar race; old GPS cannot replace selected center",
       "status": "passed",
-      "durationMs": 682
+      "durationMs": 628
     },
     {
       "name": "Map same-center cache works offline and HTTP failure; cache expiry enforced",
       "status": "passed",
-      "durationMs": 1335
+      "durationMs": 1287
     },
     {
       "name": "Brief selected-center provenance, facilities, checked-today count, copy and screenshot",
       "status": "passed",
-      "durationMs": 2562
+      "durationMs": 2397
     },
     {
       "name": "Radar location change invalidates map and brief excludes old center",
       "status": "passed",
-      "durationMs": 1282
+      "durationMs": 1297
     },
     {
       "name": "Neighbors add via button/Enter, trim/empty handling, check, reset, remove, focus and persistence",
       "status": "passed",
-      "durationMs": 1542
+      "durationMs": 1455
     },
     {
       "name": "Neighbor XSS strings render as text before and after reload",
       "status": "passed",
-      "durationMs": 828
+      "durationMs": 769
     },
     {
       "name": "Neighbor cap 50 and old check date excluded from today brief",
       "status": "passed",
-      "durationMs": 842
+      "durationMs": 887
     },
     {
       "name": "Mobile widths 320/360/390/414/768: no horizontal document overflow in populated Role D",
       "status": "passed",
-      "durationMs": 2407
+      "durationMs": 2362
     }
   ],
   "screenshots": [
     {
       "state": "D_status",
-      "path": "/home/ubuntu/work/frostline/docs/screenshots/D_status.png",
+      "path": "/home/ubuntu/work/qa/pages/screenshots/D_status.png",
       "fixture": true,
       "note": "External weather, GPS and/or map tiles are synthetic test fixtures. Real app UI."
     },
     {
       "state": "D_sos",
-      "path": "/home/ubuntu/work/frostline/docs/screenshots/D_sos.png",
+      "path": "/home/ubuntu/work/qa/pages/screenshots/D_sos.png",
       "fixture": true,
       "note": "Steady light only, flash/sound/vibration unchecked; hardware stubbed."
     },
     {
       "state": "D_map",
-      "path": "/home/ubuntu/work/frostline/docs/screenshots/D_map.png",
+      "path": "/home/ubuntu/work/qa/pages/screenshots/D_map.png",
       "fixture": true,
       "note": "External weather, GPS and/or map tiles are synthetic test fixtures. Real app UI."
     },
     {
       "state": "D_brief",
-      "path": "/home/ubuntu/work/frostline/docs/screenshots/D_brief.png",
+      "path": "/home/ubuntu/work/qa/pages/screenshots/D_brief.png",
       "fixture": true,
       "note": "External weather, GPS and/or map tiles are synthetic test fixtures. Real app UI."
     }
@@ -629,6 +629,11 @@
   ],
   "requestFailures": [
     {
+      "test": "Map GPS center distinctly labeled; brief excludes different GPS-center results",
+      "url": "https://unpkg.com/leaflet@1.9.4/dist/leaflet.css",
+      "error": "net::ERR_BLOCKED_BY_ORB"
+    },
+    {
       "test": "Map overlapping Radar → GPS HTTP searches; latest center wins",
       "url": "https://ovp.dresel.systems/api-na/interpreter",
       "error": "net::ERR_ABORTED"
@@ -934,7 +939,7 @@
       ]
     }
   ],
-  "finishedAt": "2026-12-20T11:23:31.018Z",
+  "finishedAt": "2026-12-20T11:27:27.332Z",
   "summary": {
     "total": 37,
     "passed": 37,

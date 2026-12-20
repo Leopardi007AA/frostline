@@ -1,6 +1,6 @@
 # Role D browser test report
 
-Run: 2026-12-20T11:23:00.018Z. Preview: `http://127.0.0.1:3000`. Chromium: 161.0.8219.4.
+Run: 2026-12-20T11:26:57.132Z. Preview: `https://leopardi007aa.github.io/frostline/`. Chromium: 161.0.8219.4.
 
 **37/37 tests passed; 0 failed.** Application code and other role documents were not modified.
 
