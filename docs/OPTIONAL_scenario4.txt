@@ -1,36 +1,56 @@
-// Copy EVERYTHING below this line (from the first { to the last },) and paste it on the line
-// that says: /* ADD NEW SCENARIOS ABOVE THIS LINE ... */   (click at the very START of that line, then paste)
-{
-    id: 'frostbite', icon: '\uD83E\uDDE4', title: 'Frostbite on the way home',
-    tagline: 'Your fingers have gone white and numb.',
-    intro: 'Walking home in strong wind at -18 C, you notice your fingertips are pale, hard and numb. A warm cafe is 2 minutes away.',
-    steps: [
-      { q: 'What do you do first?', options: [
-        { t: 'Get out of the cold and wind right away, into the cafe', ok: true, why: 'Frostbite gets worse with every minute of exposure. Shelter comes first.' },
-        { t: 'Keep walking the 20 minutes home, it is not that far', ok: false, why: 'More exposure can turn mild frostbite into deep tissue damage.' },
-        { t: 'Rub snow on the fingers to wake them up', ok: false, why: 'Snow is far below freezing and rubbing damages frozen skin. Never do it.' }
-      ] },
-      { q: 'You are inside. What do you take off?', options: [
-        { t: 'Wet or tight gloves, rings and anything squeezing the fingers', ok: true, why: 'Wet items keep draining heat. Rings can cut off blood flow when fingers swell.' },
-        { t: 'Nothing, the gloves will warm up by themselves', ok: false, why: 'Cold wet gloves keep chilling the skin.' },
-        { t: 'Only your hat', ok: false, why: 'The problem is at the fingers: remove wet gloves and rings.' }
-      ] },
-      { q: 'How do you rewarm the fingers?', options: [
-        { t: 'Soak them in warm (not hot) water for about 15 to 30 minutes', ok: true, why: 'Gentle, steady warmth is safe. The water should feel comfortable to an unaffected hand.' },
-        { t: 'Hold them against a hot radiator or heater', ok: false, why: 'Frozen skin is numb and can burn without you feeling it.' },
-        { t: 'Rub them hard with your other hand', ok: false, why: 'Rubbing frozen tissue can cause more damage.' }
-      ] },
-      { q: 'The skin is blistered and stays numb. What now?', options: [
-        { t: 'Cover loosely with clean dry bandage and get medical care', ok: true, why: 'Blisters and lasting numbness mean deeper frostbite. A doctor should check it.' },
-        { t: 'Pop the blisters to speed healing', ok: false, why: 'Broken blisters can get infected.' },
-        { t: 'Go back outside to finish your errands', ok: false, why: 'Re-freezing already frostbitten skin causes much worse injury.' }
-      ] }
+// FROSTLINE · SURVIVE · OPTIONAL SCENARIO 4 (frostbite)
+// Already included in js/scenarios.js. Paste it BEFORE the line "/* ADD NEW SCENARIOS */".
+  {
+    id: 'frostbite',
+    title: 'Frostbite on the Lift',
+    place: 'Ski lift · -25 C and strong wind',
+    icon: 'snow',
+    feelsLike: -25,
+    intro: [
+      'You are on a ski lift in the Dolomites. It is -25 C and the wind is strong.',
+      'There is a small hole in your glove, and you did not notice it this morning.',
+      'After twenty minutes your fingers feel numb and look white.'
     ],
-    lessons: [
-      'Frostbite warning signs: pale, waxy, hard or numb skin on fingers, toes, nose and ears.',
-      'Get out of the cold first. Do not rub skin and never use snow.',
-      'Remove wet clothing and rings, rewarm gently in warm (not hot) water.',
-      'Never rewarm with direct heat, because numb skin burns easily.',
-      'Blisters, black skin or lasting numbness mean you need medical care.'
+    steps: [
+      {
+        q: 'Your fingers are white and numb. What do you do first?',
+        answers: [
+          'Keep skiing to the next lift. It is only 10 minutes.',
+          'Get inside a warm room as soon as possible.',
+          'Rub your hands hard on your jacket.'
+        ],
+        correct: 1,
+        why: 'Numb, white or waxy skin can be frostbite. Frozen skin is numb, so you may not feel the damage. Get out of the cold first.',
+        source: 'CDC'
+      },
+      {
+        q: 'Inside the mountain lodge, what do you do with your fingers?',
+        answers: [
+          'Warm them slowly in warm (not hot) water, comfortable to the touch.',
+          'Hold them against the hot radiator to warm them fast.',
+          'Rub them with snow from outside.'
+        ],
+        correct: 0,
+        why: 'Use warm, not hot, water. Numb skin can burn easily, so no radiator, stove, heating pad or heat lamp. Do not rub the area with snow or massage it.',
+        source: 'CDC'
+      },
+      {
+        q: 'Your fingers start to hurt and turn red. A friend says you can go back out. What now?',
+        answers: [
+          'Go back out. The pain means it is fixed.',
+          'Break the small blister that appeared.',
+          'Stay inside, handle your fingers gently and get medical help.'
+        ],
+        correct: 2,
+        why: 'Pain and redness are normal while the skin warms. Do not let the area freeze again, handle it gently and do not break blisters. Frostbite should be checked by a health care provider.',
+        source: 'CDC · American Red Cross'
+      }
+    ],
+    experts: [
+      { text: 'Signs: redness or pain, white or grayish-yellow skin, firm or waxy skin, numbness.', source: 'CDC, Preventing Frostbite' },
+      { text: 'Get into a warm room, then warm the area in warm (not hot) water or with body heat.', source: 'CDC, Preventing Frostbite' },
+      { text: 'Do not rub the frostbitten area with snow or massage it.', source: 'CDC, Preventing Frostbite' },
+      { text: 'Do not use a heating pad, heat lamp, stove, fireplace or radiator. Numb skin can easily burn.', source: 'CDC, Preventing Frostbite' },
+      { text: 'Never rub the area, do not break blisters and do not let it freeze again.', source: 'American Red Cross, Hypothermia and Frostbite' }
     ]
-},
+  },

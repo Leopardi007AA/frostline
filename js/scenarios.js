@@ -1,108 +1,246 @@
-/* FROSTLINE - scenario content (owner: C).
-   Each scenario has steps. Each step has options; exactly ONE option per step has ok:true.
-   Keep every quote, comma and bracket exactly as in the examples. */
-window.FrostScenarios = [
+/* ============================================================
+   FROSTLINE · SURVIVE MODULE · SCENARIOS (ROLE C)
+   ------------------------------------------------------------
+   Contents: stories, questions, answers, explanations and
+   the expert tips ("What the experts say") for every mission.
+
+   RULES FOR EDITING (read before you type):
+   1. All texts are wrapped in single quotes ' ... '.
+      NEVER put an apostrophe ( ' ) inside a text.
+      Write: do not / cannot / it is / you are / 100 degrees
+      Not:  don't / can't / it's / you're
+   2. Each step has exactly 3 answers. "correct" is the
+      position of the right answer: 0, 1 or 2.
+   3. Every text here was checked against CDC, Ready.gov and
+      American Red Cross pages (list in docs/FONTI_C.md).
+   ============================================================ */
+
+window.FROSTLINE_SCENARIOS = [
+
+  /* ---------------------------------------------- MISSION 1
+     Personal story (role C, step 9): Dolomites, Italy. */
   {
-    id: 'car', icon: '\uD83D\uDE97', title: 'Stranded in a blizzard',
-    tagline: 'Your car is off the road and the snow keeps falling.',
-    intro: 'Your car slid off a rural road. It is -12 C, snow is falling hard, and no house is in sight. Your phone has 1 bar and 40% battery.',
-    steps: [
-      { q: 'What is your very first move?', options: [
-        { t: 'Stay in the car, switch on the hazard lights and call emergency services', ok: true, why: 'Your car is a shelter and is far easier for rescuers to find than a person on foot.' },
-        { t: 'Start walking toward the nearest town', ok: false, why: 'In a whiteout you can lose your direction within minutes, and exposure sets in fast. Leaving the car is very dangerous.' },
-        { t: 'Post on social media and wait for replies', ok: false, why: 'A post cannot give rescuers your exact location. A call to emergency services can.' }
-      ] },
-      { q: 'Your phone is at 40%. How do you save battery?', options: [
-        { t: 'Call once, share your exact location, then use battery saver and keep the phone inside your jacket', ok: true, why: 'Cold drains batteries quickly. Body heat keeps the phone alive and short calls save power.' },
-        { t: 'Keep the screen on and watch videos to stay calm', ok: false, why: 'Video drains the battery fast. You may need the phone later when rescuers call back.' },
-        { t: 'Leave the phone in the cold glove box so you do not waste it', ok: false, why: 'Batteries lose power much faster in the cold. Keep the phone warm, close to your body.' }
-      ] },
-      { q: 'You are getting cold. How do you use the engine for heat?', options: [
-        { t: 'Run it about 10 minutes every hour, with a window slightly open and the exhaust pipe clear of snow', ok: true, why: 'This saves fuel and lets fresh air in. A blocked exhaust pipe can fill the car with carbon monoxide.' },
-        { t: 'Use a camping stove inside the car for quick heat', ok: false, why: 'Burning fuel in a closed car makes carbon monoxide, a deadly gas you cannot see or smell.' },
-        { t: 'Run the engine all night with every window sealed', ok: false, why: 'Sealed windows and snow around the exhaust pipe can lead to carbon monoxide poisoning.' }
-      ] },
-      { q: 'Night falls. What is the smartest plan with your friend?', options: [
-        { t: 'Take turns staying awake, move your arms and legs, huddle together and drink fluids', ok: true, why: 'Staying alert lets you notice danger and answer rescuers. Gentle movement and shared warmth help.' },
-        { t: 'Both of you sleep deeply to save energy', ok: false, why: 'If everyone sleeps, nobody can watch the engine, the cold or the arrival of rescuers.' },
-        { t: 'Shovel snow around the car for an hour to warm up', ok: false, why: 'Heavy effort makes you sweat. Wet clothes then chill you faster, and shoveling can strain the heart.' }
-      ] }
+    id: 'blizzard',
+    title: 'Stranded in a Blizzard',
+    place: 'Dolomites · mountain road',
+    icon: 'car',
+    feelsLike: -15,
+    intro: [
+      'You are driving home from a ski day in the Dolomites.',
+      'On the way down, the road disappears under the snow. The car slides, spins and stops in a snow bank.',
+      'The engine still starts. Nobody knows where you are. The night is long.'
     ],
-    lessons: [
-      'Stay with your vehicle: it shelters you and makes you easier to find.',
-      'Call emergency services once, give your exact location, and save battery.',
-      'Run the engine only about 10 minutes per hour and keep the exhaust pipe clear (carbon monoxide).',
-      'Tie a bright cloth to the antenna so rescuers can see the car.',
-      'Take turns staying awake, keep moving gently, and avoid heavy effort that makes you sweat.'
+    steps: [
+      {
+        q: 'The car is stuck and the snow is falling harder. What do you do first?',
+        answers: [
+          'Start walking downhill to find a village.',
+          'Stay in the car. It is your shelter.',
+          'Push the car with all your strength.'
+        ],
+        correct: 1,
+        why: 'Your car blocks the wind and keeps some heat. Stay inside and wait for help. Only leave if you can clearly see help close by. Pushing hard in deep snow can hurt your heart.',
+        source: 'American Red Cross'
+      },
+      {
+        q: 'The battery is low, but the engine still starts. How do you use it?',
+        answers: [
+          'Leave the engine running all night so it stays warm.',
+          'Run it about 10 minutes each hour and keep the exhaust pipe free of snow.',
+          'Run the engine with every window shut tight.'
+        ],
+        correct: 1,
+        why: 'About ten minutes of engine each hour is enough for short bursts of heat. Open a downwind window a little for fresh air. Check that snow does not block the exhaust pipe: fumes can come inside the car.',
+        source: 'American Red Cross'
+      },
+      {
+        q: 'No snowplow is coming. How do you make sure someone finds you?',
+        answers: [
+          'Flash the headlights and play loud music.',
+          'Tie a bright red cloth to the antenna, keep the inside light on and call emergency services.',
+          'Leave the car and walk toward the valley.'
+        ],
+        correct: 1,
+        why: 'A bright cloth on the antenna is easy to see. The inside light shows that someone is in the car. Call emergency services (112 in Europe, 911 in the US) and say exactly where you are.',
+        source: 'American Red Cross'
+      }
+    ],
+    experts: [
+      { text: 'Stay in the car and wait for help. Only leave if help is visible within 100 yards (91 m).', source: 'American Red Cross, Winter Storm Safety' },
+      { text: 'Run the engine about 10 minutes each hour, keep the exhaust pipe clear of snow and open a downwind window a little.', source: 'American Red Cross, Winter Storm Safety' },
+      { text: 'Hang a brightly colored cloth on the antenna and leave the inside light on when the engine runs.', source: 'American Red Cross, Winter Storm Safety' },
+      { text: 'Avoid overexertion: pushing a car or shoveling snow can bring on a heart attack.', source: 'Ready.gov, Winter Weather' }
     ]
   },
+
+  /* ---------------------------------------------- MISSION 2 */
   {
-    id: 'blackout', icon: '\uD83C\uDFE0', title: 'Blackout at -20 C',
-    tagline: 'The grid is down and the cold is moving in.',
-    intro: 'A storm took down the power grid. Your heating is off, the apartment is cooling, and the forecast says two more days of deep cold.',
-    steps: [
-      { q: 'Where do you stay?', options: [
-        { t: 'In one small interior room, with doors closed and blankets hung over windows and doorways', ok: true, why: 'A small room is easier to keep warm with body heat, and blankets block drafts.' },
-        { t: 'In the biggest room so everyone has space', ok: false, why: 'A big room loses heat quickly. Smaller is warmer.' },
-        { t: 'Spread out in different rooms to keep moving', ok: false, why: 'You lose shared body heat and nobody can notice if someone gets too cold.' }
-      ] },
-      { q: 'You want more heat. What is the safest option?', options: [
-        { t: 'Wear layers and a hat, share blankets and sleeping bags, and stay together', ok: true, why: 'Layers trap warm air and cost nothing. This method creates no dangerous fumes.' },
-        { t: 'Turn on the gas oven and leave the door open', ok: false, why: 'Ovens are not made for heating. They can release carbon monoxide and start fires.' },
-        { t: 'Bring the barbecue grill indoors', ok: false, why: 'Grills and camping stoves produce deadly carbon monoxide indoors. Never use them inside.' }
-      ] },
-      { q: 'Pipes could freeze. What do you do?', options: [
-        { t: 'Open the cabinets under sinks, let taps drip slightly, and find the main water shut-off', ok: true, why: 'Moving water and warmer air around pipes help prevent freezing. Knowing the shut-off limits damage if a pipe bursts.' },
-        { t: 'Close every tap tightly so nothing moves', ok: false, why: 'Still water freezes faster. A slight drip helps.' },
-        { t: 'Thaw a frozen pipe with a blowtorch', ok: false, why: 'Open flames cause fires and can burst the pipe. Use gentle warmth, such as a hair dryer, away from water.' }
-      ] },
-      { q: 'An elderly neighbor lives alone upstairs. What do you do?', options: [
-        { t: 'Check on them safely, offer your warm room, and call emergency services if they seem confused or very cold', ok: true, why: 'Older people get dangerously cold faster. Confusion can be a sign of hypothermia.' },
-        { t: 'Assume they are fine, because they would call if they needed help', ok: false, why: 'Many people do not ask for help. A quick check can save a life.' },
-        { t: 'Tell them to run their gas stove all night for heat', ok: false, why: 'This risks carbon monoxide poisoning and fire.' }
-      ] }
+    id: 'blackout',
+    title: 'Blackout at -20 C',
+    place: 'Home · power cut in the night',
+    icon: 'house',
+    feelsLike: -20,
+    intro: [
+      'The power goes out at home on the coldest night of the year.',
+      'Outside it is -20 C and the radiators go cold. Your phone shows a low battery.',
+      'Your uncle is asleep upstairs. He is over 70.'
     ],
-    lessons: [
-      'Heat one small room and block drafts with blankets.',
-      'Never use ovens, grills, camp stoves or generators indoors: carbon monoxide kills.',
-      'Layers, hats and shared body heat are the safest heat source.',
-      'Protect pipes: open cabinets, drip taps, know your water shut-off.',
-      'Check on elderly or vulnerable neighbors, because cold is most dangerous for them.'
+    steps: [
+      {
+        q: 'A neighbor lends you a portable generator. Where do you put it?',
+        answers: [
+          'In the garage, with the garage door open.',
+          'Outside, at least 20 feet (6 m) from windows, doors and vents.',
+          'In the kitchen, so you can keep an eye on it.'
+        ],
+        correct: 1,
+        why: 'Generator fumes contain carbon monoxide (CO). CO has no color and no smell, and a garage is still a closed space. The only safe place is outdoors, far from windows, doors and vents.',
+        source: 'Ready.gov'
+      },
+      {
+        q: 'The living room is still cold. How do you try to heat it?',
+        answers: [
+          'Turn on the gas oven and leave the oven door open.',
+          'Light ten candles in the middle of the room.',
+          'Wear layers and a hat, drink warm drinks and use a flashlight instead of candles.'
+        ],
+        correct: 2,
+        why: 'Never heat a home with a gas stove or oven. Candles are a fire risk, so battery lights are safer. Layers keep your body heat in, and warm drinks help, but avoid alcohol and too much caffeine.',
+        source: 'Ready.gov · American Red Cross'
+      },
+      {
+        q: 'Later, your uncle says he has a headache, he feels dizzy and wants to sleep. What do you do?',
+        answers: [
+          'Let him sleep. He will feel better in the morning.',
+          'Get everyone to fresh air right away and call 112 (911 in the US).',
+          'Give him a glass of wine to warm him up.'
+        ],
+        correct: 1,
+        why: 'Headache, dizziness and weakness can be signs of CO poisoning. Do not wait: get fresh air right away and call for help. Alcohol makes the body lose heat faster.',
+        source: 'American Red Cross'
+      }
+    ],
+    experts: [
+      { text: 'Never use a generator, grill or camp stove inside a home, garage, basement or partly enclosed area.', source: 'American Red Cross, Safe generator use' },
+      { text: 'Use generators outdoors, at least 20 feet away from windows, doors and attached garages.', source: 'Ready.gov, Winter Weather' },
+      { text: 'Never heat your home with a gas stovetop or oven.', source: 'Ready.gov, Winter Weather' },
+      { text: 'Avoid candles because of the fire risk. Use battery-powered lights and flashlights.', source: 'American Red Cross, Winter Storm Safety' },
+      { text: 'Drink plenty of warm fluids but avoid caffeine and alcohol.', source: 'American Red Cross, Winter Storm Safety' }
     ]
   },
+
+  /* ---------------------------------------------- MISSION 3 */
   {
-    id: 'hypo', icon: '\uD83C\uDFD4\uFE0F', title: 'Mountain rescue',
-    tagline: 'Your hiking buddy is shaking and confused.',
-    intro: 'Your friend slows down, shivers hard, stumbles and mumbles. Snow starts to fall and the car is 40 minutes away.',
-    steps: [
-      { q: 'What do you do first?', options: [
-        { t: 'Stop hiking, get out of the wind and call emergency services', ok: true, why: 'These are signs of hypothermia. Stop further heat loss and get help on the way.' },
-        { t: 'Keep walking fast so exercise warms them up', ok: false, why: 'A hypothermic person is already exhausted. Pushing on drains energy and heat.' },
-        { t: 'Give them a sip of alcohol to warm up', ok: false, why: 'Alcohol makes the body lose heat faster and clouds judgment.' }
-      ] },
-      { q: 'Their jacket and gloves are soaked. Now what?', options: [
-        { t: 'Replace wet clothing with dry layers and insulate them from the ground with a backpack or mat', ok: true, why: 'Wet clothing pulls heat out of the body, and the cold ground steals more.' },
-        { t: 'Leave the wet clothes on and add one dry jacket over them', ok: false, why: 'Wet layers keep draining heat even under a dry jacket.' },
-        { t: 'Rub their arms and legs hard to restore circulation', ok: false, why: 'Rough rubbing can harm cold skin and does not warm the core. Handle them gently.' }
-      ] },
-      { q: 'How do you rewarm them?', options: [
-        { t: 'Slowly: warm (not hot) packs wrapped in cloth on chest, neck and armpits, with blankets all around', ok: true, why: 'Warming the core first is safest. Heat packs must be wrapped to avoid burns.' },
-        { t: 'Put them under a very hot shower right away', ok: false, why: 'Sudden strong heat is dangerous for a very cold body, and they may not be able to stand.' },
-        { t: 'Massage their legs and warm their hands and feet first', ok: false, why: 'Warming limbs first can push cold blood back to the heart. Warm the core.' }
-      ] },
-      { q: 'They stop shivering and get very drowsy. What now?', options: [
-        { t: 'Treat it as severe: keep them lying flat and still, handle them gently, watch their breathing and keep the emergency call going', ok: true, why: 'Shivering that stops can mean the body is losing the fight. This is an emergency.' },
-        { t: 'Good news, the shivering stopped so they are warming up', ok: false, why: 'Stopped shivering plus drowsiness is a danger sign, not an improvement.' },
-        { t: 'Make them stand and walk to the car', ok: false, why: 'Movement can strain a severely cold heart. Wait for rescuers.' }
-      ] }
+    id: 'mountain',
+    title: 'Mountain Rescue',
+    place: 'Alpine trail · a storm rolls in',
+    icon: 'mountain',
+    feelsLike: -12,
+    intro: [
+      'You are hiking in the mountains with your friend Luca.',
+      'A storm surprises you. Luca slips into a stream and now his clothes are wet.',
+      'He is confused, his words come out slurred, and he wants to lie down in the snow.'
     ],
-    lessons: [
-      'Shivering, stumbling, slurred speech and confusion are hypothermia warning signs.',
-      'Shelter from wind and call for help early.',
-      'Swap wet clothes for dry ones, insulate from the ground, handle gently.',
-      'Warm the core slowly and never with alcohol, rubbing or very hot water.',
-      'When shivering stops and drowsiness starts, it is an emergency: call and keep the person flat.'
+    steps: [
+      {
+        q: 'Luca is cold, wet and confused. What is the first thing you do?',
+        answers: [
+          'Make him walk fast to warm up.',
+          'Move him out of the wind, take off his wet clothes and dry him.',
+          'Give him a big glass of wine to warm him.'
+        ],
+        correct: 1,
+        why: 'This looks like hypothermia, and it is a medical emergency. Get him out of the wind, remove wet clothing and dry him. Handle him gently: do not make him walk far.',
+        source: 'CDC'
+      },
+      {
+        q: 'How do you warm him?',
+        answers: [
+          'Warm the middle of his body first: chest, neck and head, under dry blankets.',
+          'Put his cold hands and feet in hot water.',
+          'Rub his arms and legs hard to get the blood moving.'
+        ],
+        correct: 0,
+        why: 'Warm the center of the body first, using dry blankets or your own body heat under loose layers. Do not warm him too fast, for example in hot water, and handle him gently.',
+        source: 'CDC · American Red Cross'
+      },
+      {
+        q: 'You have a thermos of warm sweet tea and a phone with low signal. What now?',
+        answers: [
+          'Make him walk down to the valley to get warm.',
+          'Wait until morning before calling anyone.',
+          'Call emergency services, share your location and give him a little warm tea because he is awake.'
+        ],
+        correct: 2,
+        why: 'A body temperature below 35 C (95 F) is an emergency. Warm drinks can help if the person is awake. Never give drinks to someone who is unconscious. Get medical help as soon as possible.',
+        source: 'CDC'
+      }
+    ],
+    experts: [
+      { text: 'Signs: shivering, exhaustion, confusion, fumbling hands, memory loss, slurred speech, drowsiness.', source: 'CDC, Preventing Hypothermia' },
+      { text: 'A body temperature below 95 F (35 C) is an emergency. Get medical attention immediately.', source: 'CDC · Ready.gov' },
+      { text: 'Get the person into a warm room, remove wet clothing and warm the center of the body: chest, neck, head and groin.', source: 'CDC, Preventing Hypothermia' },
+      { text: 'Warm drinks can help, but no alcohol, and never give drinks to an unconscious person.', source: 'CDC, Preventing Hypothermia' },
+      { text: 'Warm the core first, not the hands and feet. Do not warm the person too fast.', source: 'American Red Cross, Hypothermia and Frostbite' }
     ]
-  }
-  /* ADD NEW SCENARIOS ABOVE THIS LINE (the scenario before this line must end with a comma) */
+  },
+
+  /* ---------------------------------------------- MISSION 4
+     Frostbite (the optional 4th mission, already included) */
+  {
+    id: 'frostbite',
+    title: 'Frostbite on the Lift',
+    place: 'Ski lift · -25 C and strong wind',
+    icon: 'snow',
+    feelsLike: -25,
+    intro: [
+      'You are on a ski lift in the Dolomites. It is -25 C and the wind is strong.',
+      'There is a small hole in your glove, and you did not notice it this morning.',
+      'After twenty minutes your fingers feel numb and look white.'
+    ],
+    steps: [
+      {
+        q: 'Your fingers are white and numb. What do you do first?',
+        answers: [
+          'Keep skiing to the next lift. It is only 10 minutes.',
+          'Get inside a warm room as soon as possible.',
+          'Rub your hands hard on your jacket.'
+        ],
+        correct: 1,
+        why: 'Numb, white or waxy skin can be frostbite. Frozen skin is numb, so you may not feel the damage. Get out of the cold first.',
+        source: 'CDC'
+      },
+      {
+        q: 'Inside the mountain lodge, what do you do with your fingers?',
+        answers: [
+          'Warm them slowly in warm (not hot) water, comfortable to the touch.',
+          'Hold them against the hot radiator to warm them fast.',
+          'Rub them with snow from outside.'
+        ],
+        correct: 0,
+        why: 'Use warm, not hot, water. Numb skin can burn easily, so no radiator, stove, heating pad or heat lamp. Do not rub the area with snow or massage it.',
+        source: 'CDC'
+      },
+      {
+        q: 'Your fingers start to hurt and turn red. A friend says you can go back out. What now?',
+        answers: [
+          'Go back out. The pain means it is fixed.',
+          'Break the small blister that appeared.',
+          'Stay inside, handle your fingers gently and get medical help.'
+        ],
+        correct: 2,
+        why: 'Pain and redness are normal while the skin warms. Do not let the area freeze again, handle it gently and do not break blisters. Frostbite should be checked by a health care provider.',
+        source: 'CDC · American Red Cross'
+      }
+    ],
+    experts: [
+      { text: 'Signs: redness or pain, white or grayish-yellow skin, firm or waxy skin, numbness.', source: 'CDC, Preventing Frostbite' },
+      { text: 'Get into a warm room, then warm the area in warm (not hot) water or with body heat.', source: 'CDC, Preventing Frostbite' },
+      { text: 'Do not rub the frostbitten area with snow or massage it.', source: 'CDC, Preventing Frostbite' },
+      { text: 'Do not use a heating pad, heat lamp, stove, fireplace or radiator. Numb skin can easily burn.', source: 'CDC, Preventing Frostbite' },
+      { text: 'Never rub the area, do not break blisters and do not let it freeze again.', source: 'American Red Cross, Hypothermia and Frostbite' }
+    ]
+  },
+
+  /* ADD NEW SCENARIOS */
 ];
